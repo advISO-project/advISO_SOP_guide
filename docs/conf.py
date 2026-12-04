@@ -180,6 +180,27 @@ details.sd-dropdown .wy-table-responsive table th {{
 .rst-content .admonition.block-pick .admonition-title {{ background: #E69F00; color: #14171C; }}
 .rst-content .admonition.block-optional {{ background: #F6EBF2; }}
 .rst-content .admonition.block-optional .admonition-title {{ background: #A8538A; }}
+
+/* Example SOP extracts: source line and team-coloured rule (team colours match the case study figures) */
+.sx-src {{ font-size: 85%; color: #555D6A; margin: 0 0 12px !important; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }}
+.sx-src code {{ font-size: 95% !important; color: #14171C !important; background: #F1F3F5 !important; border: none !important; padding: 1px 6px !important; border-radius: 4px; }}
+.sx-src-icon {{ color: #7A818C; flex: none; }}
+.sx-extract {{ border-left: 3px solid #5B6472; padding: 2px 0 2px 16px; margin: 0 0 4px; }}
+.sx-extract > :last-child {{ margin-bottom: 0 !important; }}
+.sx-pre {{ border-left-color: #7A3E9D; }}
+.sx-lab {{ border-left-color: #2E8A5B; }}
+.sx-bio {{ border-left-color: #1D6492; }}
+.sx-cs {{ border-left-color: #C25A16; }}
+.sx-acc {{ border-left-color: #5B6472; }}
+.rst-content .sx-extract p.rubric.sx-sub {{ font-weight: 700; margin: 18px 0 8px; color: #5B6472; }}
+.rst-content .sx-pre p.rubric.sx-sub {{ color: #7A3E9D; }}
+.rst-content .sx-lab p.rubric.sx-sub {{ color: #2E8A5B; }}
+.rst-content .sx-bio p.rubric.sx-sub {{ color: #1D6492; }}
+.rst-content .sx-cs p.rubric.sx-sub {{ color: #C25A16; }}
+.sx-src a.sx-src-link code {{ color: #7A3E9D !important; text-decoration: underline; text-underline-offset: 2px; }}
+.sx-src a.sx-src-link:hover code {{ background: #F4EEF8 !important; }}
+.sx-src a.sx-src-dl {{ margin-left: auto; font-size: 95%; color: #7A3E9D; white-space: nowrap; }}
+.sx-src a.sx-src-dl::before {{ content: "\\2193\\00a0"; }}
 """)
 
 _settings_path = os.path.join(os.path.dirname(__file__), '_brand_assets', '_settings.html')
