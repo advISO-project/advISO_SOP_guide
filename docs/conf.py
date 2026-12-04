@@ -11,10 +11,10 @@ from datetime import date
 guide_name = 'advISO SOP Writing Guide'
 author = 'Cardiff University, Public Health Wales, Wellcome Sanger Institute & University of the Western Cape'
 copyright = f'{date.today().year}, {author}'
-release = '0.2'
-version = '0.2.0'
+release = '1.0'
+version = '1.0.0'
 
-under_development = True
+under_development = False
 
 guide_subtitle = 'SOP Guide'
 
@@ -89,8 +89,21 @@ html_theme = 'sphinx_rtd_theme'
 
 html_static_path = ['_static']
 
+# Footer: links, release date and no default "Built with Sphinx" line (the footer template adds its own)
+html_show_sphinx = False
+html_context = {
+    'github_repo': github_repo,
+    'github_branch': 'main',
+    'release_date_long': f"{date.today().day} {date.today():%B %Y}",
+}
+
 html_css_files = [
     'custom.css',
+    'lightbox.css',
+]
+
+html_js_files = [
+    'lightbox.js',
 ]
 
 html_theme_options = {
@@ -130,6 +143,43 @@ with open(_css_path, 'w') as _f:
   transform: translateY(-3px);
   box-shadow: 0 6px 14px rgba(0,0,0,.25);
 }}
+
+/* Let tables wrap instead of scrolling sideways: any table given
+   :class: wrap-table, and all tables inside example dropdowns */
+table.wrap-table td,
+table.wrap-table th,
+details.sd-dropdown .wy-table-responsive table td,
+details.sd-dropdown .wy-table-responsive table th {{
+  white-space: normal !important;
+}}
+
+/* Coloured accent cards (Introduction and case study pages) */
+.card-accent {{ border-top-width: 5px !important; }}
+.accent-green {{ border-top-color: #2E8A5B !important; }}
+.accent-blue {{ border-top-color: #1D6492 !important; }}
+.accent-purple {{ border-top-color: #7A3E9D !important; }}
+.accent-orange {{ border-top-color: #C25A16 !important; }}
+.accent-green .sd-octicon {{ fill: #2E8A5B; }}
+.accent-blue .sd-octicon {{ fill: #1D6492; }}
+.accent-purple .sd-octicon {{ fill: #7A3E9D; }}
+.accent-orange .sd-octicon {{ fill: #C25A16; }}
+.accent-slate {{ border-top-color: #5B6472 !important; }}
+.accent-slate .sd-octicon {{ fill: #5B6472; }}
+.accent-green .sd-btn-success {{ background-color: #2E8A5B !important; border-color: #2E8A5B !important; color: #fff !important; }}
+.accent-green .sd-btn-success:hover {{ background-color: #1F6743 !important; border-color: #1F6743 !important; }}
+.accent-green .sd-btn-success .sd-octicon {{ fill: #fff; }}
+.accent-required {{ border-top-color: #0072B2 !important; }}
+.accent-pick {{ border-top-color: #E69F00 !important; }}
+.accent-optional {{ border-top-color: #A8538A !important; }}
+.accent-required .sd-card-text, .accent-pick .sd-card-text, .accent-optional .sd-card-text {{ font-size: 85%; color: #555D6A; }}
+
+/* Building block type banners, coloured to match the building block figures */
+.rst-content .admonition.block-required {{ background: #E5F1F8; }}
+.rst-content .admonition.block-required .admonition-title {{ background: #0072B2; }}
+.rst-content .admonition.block-pick {{ background: #FDF3DE; }}
+.rst-content .admonition.block-pick .admonition-title {{ background: #E69F00; color: #14171C; }}
+.rst-content .admonition.block-optional {{ background: #F6EBF2; }}
+.rst-content .admonition.block-optional .admonition-title {{ background: #A8538A; }}
 """)
 
 _settings_path = os.path.join(os.path.dirname(__file__), '_brand_assets', '_settings.html')
