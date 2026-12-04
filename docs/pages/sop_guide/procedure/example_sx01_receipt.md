@@ -1,0 +1,64 @@
+*Example content from a pre-examination SOP describing how Service X requests and samples are received, checked and registered. Document ID SX-PRE-SOP-001.*
+
+```{raw} html
+<hr />
+```
+
+**Procedure**
+
+**1. Prepare at the start of the shift**
+
+1. Record the Service X refrigerator temperature on the temperature log. If it is outside 2–8 °C, tell the supervisor before storing any samples.
+2. Log in to LIMS and open the **Reception** module.
+3. Check that the label printer has labels and the spill kit is complete.
+
+**2. Receive the delivery**
+
+1. Samples arrive by courier or by the internal transport service. For courier deliveries, sign the manifest with the date and time of receipt. For internal transport, collect the boxes from the delivery point at each scheduled drop.
+2. Take each transport box unopened to the safety cabinet. Note any box that is wet, stained or damaged on the manifest or, for internal deliveries, in LIMS.
+3. Open the boxes inside the safety cabinet. Keep each sample together with its request form until it is registered.
+
+**3. Check the sample and form match**
+
+Check the sample label and the request form against each item below. Every item marked "must match" must be identical on both.
+
+| Item | Sample label | Request form | Rule |
+| --- | --- | --- | --- |
+| Full name | Required | Required | Must match |
+| Date of birth or NHS number | At least one | Both preferred | Must match where present on both |
+| Sample type | Recommended | Required | Must match if on the label |
+| Date of collection | Required | Required | Must match |
+| Requester and location | Not required | Required | — |
+| Test requested | Not required | Service X sequencing | — |
+
+If any "must match" item differs or is missing, the sample is non-conforming: go to step 7.
+
+**4. Check the acceptance criteria**
+
+Work through each criterion in Appendix 1. In LIMS, the reception checklist for test code `SXSEQ` lists the same criteria; tick each one as you check it. If any criterion is not met, go to step 7.
+
+**5. Register the sample**
+
+1. In **Reception**, select **New registration**.
+2. Search for the patient by NHS number. If a record is found, check that the name and date of birth match the form. If no record is found, search by name and date of birth; if still none, select **New patient** and enter the details exactly as on the form.
+3. Add test code `SXSEQ`, then enter the sample type, date and time of collection, and requester code. LIMS records the time of receipt automatically.
+4. Select **Save**. LIMS creates the laboratory number and prints three labels.
+5. Apply one label lengthways to the sample container, without covering the patient's details. Apply one to the top right of the request form. Keep the third with the sample for the wet laboratory.
+
+**6. Scan the form and store the sample**
+
+1. Stamp the request form with the date of receipt, then scan it into LIMS using the reception scanner and check that the image is legible.
+2. Place the sample in the next free position in the Service X rack in the refrigerator, and record the rack position in LIMS.
+3. Registered samples appear on the wet laboratory's extraction worklist. The wet laboratory collects from the rack at 10:00 and 14:00; this is the handover to SX-02.
+
+**7. Non-conforming samples**
+
+1. Register the sample as in step 5, so it can be tracked, but tick the **Hold** box before selecting **Save**.
+2. Place it in the quarantine rack in the refrigerator, not the Service X rack.
+3. Bring the sample and its request form to the attention of the laboratory section lead within 1 hour.
+4. Where the request form has insufficient information, for example no date of collection or an unclear sample type, the laboratory section lead contacts the requesting clinician to obtain it, and records in LIMS who provided the information and when.
+5. The laboratory section lead then decides one of:
+   - **Accept**: the sample is released to the Service X rack, and LIMS adds the comment chosen by the laboratory section lead to the report.
+   - **Reject**: LIMS records the rejection code from Appendix 2.
+6. For rejected samples, telephone the requester the same working day. Record in LIMS who you spoke to, when, and that a repeat sample was requested.
+7. If the problem was caused within the laboratory, for example a sample delayed in reception, raise a nonconformity under SX-QMS-SOP-004.
