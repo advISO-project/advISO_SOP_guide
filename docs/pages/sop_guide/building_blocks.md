@@ -38,7 +38,9 @@ change_history/change_history
 
 ---
 
-## Required
+```{rubric} Required
+:class: bb-group
+```
 
 ::::{grid} 2 3 3 3
 :gutter: 2
@@ -81,7 +83,9 @@ change_history/change_history
 
 ::::
 
-## Pick one from each pair
+```{rubric} Pick one from each pair
+:class: bb-group
+```
 
 ::::{grid} 2 2 2 2
 :gutter: 2
@@ -112,7 +116,9 @@ change_history/change_history
 
 ::::
 
-## Optional
+```{rubric} Optional
+:class: bb-group
+```
 
 ::::{grid} 2 3 3 3
 :gutter: 2

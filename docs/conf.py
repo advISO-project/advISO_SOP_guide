@@ -192,6 +192,8 @@ details.sd-dropdown .wy-table-responsive table th {{
 .sx-bio {{ border-left-color: #1D6492; }}
 .sx-cs {{ border-left-color: #C25A16; }}
 .sx-acc {{ border-left-color: #5B6472; }}
+/* Building block group labels: look like section headings but stay out of the sidebar */
+.rst-content p.rubric.bb-group {{ font-family: "Roboto Slab", "ff-tisa-web-pro", "Georgia", Arial, sans-serif; font-size: 150%; font-weight: 700; text-align: left; margin: 0 0 24px; line-height: 1.2; color: #404040; }}
 .rst-content .sx-extract p.rubric.sx-sub {{ font-weight: 700; margin: 18px 0 8px; color: #5B6472; }}
 .rst-content .sx-pre p.rubric.sx-sub {{ color: #7A3E9D; }}
 .rst-content .sx-lab p.rubric.sx-sub {{ color: #2E8A5B; }}
