@@ -1,6 +1,12 @@
 # Quality Control & Verification
 
-This section should outline the quality control (QC) measures and verification steps implemented to ensure the accuracy, reliability, and reproducibility of the procedure described in the SOP. Clear documentation of QC practices helps maintain confidence in results and supports compliance with regulatory and accreditation standards.
+:::{admonition} Optional
+:class: block-optional
+
+Include this section if the procedure needs it. For example, where quality control measures or verification steps are used to check the procedure's results.
+:::
+
+The 'Quality Control & Verification' section of an SOP should outline the quality control (QC) measures and verification steps implemented to ensure the accuracy, reliability, and reproducibility of the procedure described in the SOP. Clear documentation of QC practices helps maintain confidence in results and supports compliance with regulatory and accreditation standards.
 
 This section may include:
 
@@ -11,39 +17,44 @@ This section may include:
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px01_receipt.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
 
-```{include} example_training.md
+```{include} example_px03_library.md
 ```
 
 :::
 
-:::{dropdown} 🌌 Galaxy Training Procedure
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-```{include} example_galaxy.md
+```{include} example_px06_analysis.md
 ```
 
 :::
 
-:::{dropdown} 🧪 Laboratory Procedure
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` PX-08 · Report authorisation
 
-```{include} example_lab.md
+```{include} example_px08_authorisation.md
 ```
 
 :::
 
-:::{dropdown} 💻 Code Update & Review Procedure
+:::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
 
-```{include} example_code_review.md
+```{include} example_px_code_review.md
+```
+
+:::
+
+:::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
+
+```{include} example_px_training.md
 ```
 
 :::

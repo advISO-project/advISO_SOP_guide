@@ -1,42 +1,46 @@
 # Underlying Principles
 
-The underlying principles section of an SOP can be used to provide background information of relevance to the procedure being documented.
+:::{admonition} Optional
+:class: block-optional
+
+Include this section if the procedure needs it. For example, where background on the method or technology helps users understand the procedure.
+:::
+
+The 'Underlying Principles' section of an SOP can be used to provide background information of relevance to the procedure being documented. It helps users understand why each step is carried out, not just how, so they can recognise when something has gone wrong.
+
+This section may include:
+
+- **Scientific basis:** The principle the method relies on (e.g. how a library preparation chemistry works, or how reads are assembled and variants called).
+- **Workflow overview:** A summary of the main stages of the procedure, ideally with a diagram, before the detail given in the Procedure section.
+- **Key assumptions:** Any assumptions the method relies on (e.g. that the reference genome is representative, or a minimum read depth).
+- **Supporting evidence:** References to the literature, guidelines or validation work the method is based on.
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px03_library.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-```{include} example_training.md
+```{include} example_px06_analysis.md
 ```
 
 :::
 
-:::{dropdown} 🌌 Galaxy Training Procedure
+:::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
 
-```{include} example_galaxy.md
+```{include} example_px_code_review.md
 ```
 
 :::
 
-:::{dropdown} 🧪 Laboratory Procedure
+:::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
 
-```{include} example_lab.md
-```
-
-:::
-
-:::{dropdown} 💻 Code Update & Review Procedure
-
-```{include} example_code_review.md
+```{include} example_px_training.md
 ```
 
 :::

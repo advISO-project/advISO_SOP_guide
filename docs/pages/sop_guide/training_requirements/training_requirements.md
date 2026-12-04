@@ -1,44 +1,64 @@
 (sop-guide-training-requirements)=
 
-# Training requirements
+# Training Requirements
 
-The Training Requirements section of an SOP outlines what knowledge, skills, qualifications, or resources a person must have before they are allowed to perform the procedure. Its purpose is to ensure that only properly prepared individuals carry out the task, which protects quality, safety, and consistency. It can be separated into sections, for example; prerequisites, and training materials needed.
+:::{admonition} Optional
+:class: block-optional
+
+Include this section if the procedure needs it. For example, where staff need specific knowledge, skills or qualifications before they perform the procedure.
+:::
+
+The 'Training Requirements' section of an SOP outlines what knowledge, skills, qualifications, or resources a person must have before they are allowed to perform the procedure. Its purpose is to ensure that only properly prepared individuals carry out the task, which protects quality, safety, and consistency.
+
+This section may include:
+
+- **Prerequisites:** Qualifications or prior training needed before starting (e.g. a relevant degree, or completion of the laboratory induction).
+- **Training materials:** Documents, courses or datasets used to train staff in the procedure.
+- **Competency assessment:** How competency is assessed and signed off before staff work unsupervised, and how often it is reassessed.
+- **Training records:** Where training and competency records are kept.
+
+For more on assessing and recording competency, see the [advISO Competency Guide](https://adviso-competency-guide.readthedocs.io/).
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px01_receipt.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
 
-```{include} example_training.md
+```{include} example_px03_library.md
 ```
 
 :::
 
-:::{dropdown} 🌌 Galaxy Training Procedure
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-```{include} example_galaxy.md
+```{include} example_px06_analysis.md
 ```
 
 :::
 
-:::{dropdown} 🧪 Laboratory Procedure
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` PX-08 · Report authorisation
 
-```{include} example_lab.md
+```{include} example_px08_authorisation.md
 ```
 
 :::
 
-:::{dropdown} 💻 Code Update & Review Procedure
+:::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
 
-```{include} example_code_review.md
+```{include} example_px_code_review.md
+```
+
+:::
+
+:::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
+
+```{include} example_px_training.md
 ```
 
 :::

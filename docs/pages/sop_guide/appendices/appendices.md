@@ -1,39 +1,64 @@
 # Appendix
 
-An optional *'Appendix'* section of an SOP can be used to provide supplementary information relevant to to the procedure. Such information may include example reports, schematics of bioinformatics pipelines, work flow diagrams etc.
+:::{admonition} Optional
+:class: block-optional
+
+Include this section if the procedure needs it.
+:::
+
+The 'Appendix' section of an SOP can be used to provide supplementary information relevant to the procedure.
+
+This section may include:
+
+- **Example outputs:** Example reports, worksheets or completed forms.
+- **Diagrams:** Schematics of bioinformatics pipelines or workflow diagrams.
+- **Templates:** Blank forms, checklists or templates (e.g. merge request templates).
+- **Reference tables:** e.g. index sequences, QC thresholds or lookup tables.
+
+Anything users need in order to perform the procedure belongs in the main body; the appendix is for material that supports it. Label each appendix (Appendix A, B and so on) and refer to it from the relevant step.
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px01_receipt.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
 
-```{include} example_training.md
+```{include} example_px03_library.md
 ```
 
 :::
 
-:::{dropdown} 🌌 Galaxy Training Procedure
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-```{include} example_galaxy.md
+```{include} example_px06_analysis.md
 ```
 
 :::
 
-:::{dropdown} 🧪 Laboratory Procedure
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` PX-08 · Report authorisation
 
-```{include} example_lab.md
+```{include} example_px08_authorisation.md
 ```
 
-::::::{dropdown} 💻 Code Update & Review Procedure
-.. include:: example_code_review.md
+:::
+
+:::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
+
+```{include} example_px_code_review.md
+```
+
+:::
+
+:::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
+
+```{include} example_px_training.md
+```
+
 :::
 
 ```{raw} html

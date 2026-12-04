@@ -2,11 +2,13 @@
 
 # Equipment & Reagents
 
-:::{important}
-This section is suitable for laboratory procedures. For desk-based procedures use the {ref}`Resources & Tools <sop-guide-resources-tools>` section instead.
+:::{admonition} Pick one
+:class: block-pick
+
+Use **either** this section, for laboratory procedures, **or** {ref}`Resources & Tools <sop-guide-resources-tools>`, for desk-based procedures such as bioinformatics analysis.
 :::
 
-This section should list all physical items required to perform the procedure, ensuring compliance with safety standards and proper preparation before starting.
+The 'Equipment & Reagents' section of an SOP should list all physical items required to perform the procedure, ensuring compliance with safety standards and proper preparation before starting.
 
 Depending on the procedure, this may include:
 
@@ -19,39 +21,16 @@ Depending on the procedure, this may include:
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px01_receipt.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
 
-```{include} example_training.md
-```
-
-:::
-
-:::{dropdown} 🌌 Galaxy Training Procedure
-
-```{include} example_galaxy.md
-```
-
-:::
-
-:::{dropdown} 🧪 Laboratory Procedure
-
-```{include} example_lab.md
-```
-
-:::
-
-:::{dropdown} 💻 Code Update & Review Procedure
-
-```{include} example_code_review.md
+```{include} example_px03_library.md
 ```
 
 :::

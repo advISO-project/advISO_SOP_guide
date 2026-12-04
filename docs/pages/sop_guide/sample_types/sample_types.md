@@ -1,52 +1,33 @@
+(sop-guide-sample-types)=
+
 # Specimen Type & Test Selection
 
-:::{important}
-This section is relevant to SOPs involving the direct use of specimens, which will predominately consist of laboratory procedures or sample reception/triage.
+:::{admonition} Pick one
+:class: block-pick
+
+Use **either** this section, where specimens are handled directly, such as laboratory procedures or sample reception, **or** {ref}`Data Type & Analysis Selection <sop-guide-data-types>`, where data is analysed or passes through a computational pipeline. If neither applies, leave both out.
 :::
 
-The *'Specimen Type & Test Selection'* section of an SOP should describe the types of specimens for which the procedure has been validated. It must also outline the acceptance criteria that determine whether the specimen is suitable for analysis. In cases where multiple workflows or test options are available, this section should also provide clear criteria for selecting the appropriate test option.
+The 'Specimen Type & Test Selection' section of an SOP should describe the types of specimens for which the procedure has been validated. It must also outline the acceptance criteria that determine whether the specimen is suitable for analysis. In cases where multiple workflows or test options are available, this section should also provide clear criteria for selecting the appropriate test option.
 
 Key points to cover include:
 
-- **Validate specimen types:** List the specimen types that have been approved for use with the procedure (e.g. blood, urine, tissue, swabs, serum etc).
+- **Validated specimen types:** List the specimen types that have been approved for use with the procedure (e.g. blood, urine, tissue, swabs, serum etc).
 - **Acceptance criteria:** Define the minimum requirements for specimen quality, volume, labelling, and storage conditions to ensure sample integrity and confirm sample origin.
 - **Test Selection:** Provide clear guidance on how to choose between different testing workflows or assays based on specimen type received or clinical indications.
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px01_receipt.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
 
-```{include} example_training.md
-```
-
-:::
-
-:::{dropdown} 🌌 Galaxy Training Procedure
-
-```{include} example_galaxy.md
-```
-
-:::
-
-:::{dropdown} 🧪 Laboratory Procedure
-
-```{include} example_lab.md
-```
-
-:::
-
-:::{dropdown} 💻 Code Update & Review Procedure
-
-```{include} example_code_review.md
+```{include} example_px03_library.md
 ```
 
 :::

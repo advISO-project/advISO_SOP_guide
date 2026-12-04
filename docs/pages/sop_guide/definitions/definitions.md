@@ -1,42 +1,64 @@
 # Definitions
 
-This section of an SOP should include definitions of scientific, technical, and procedural terms used throughout the document. Providing clear definitions ensures that all staff members interpret terminology consistently and reduces the risk of misunderstanding. Definitions should also cover any abbreviations or acronyms that are specific to the SOP.
+:::{admonition} Optional
+:class: block-optional
+
+Include this section if the procedure needs it. For example, where the SOP uses technical terms, abbreviations or acronyms that users may not know.
+:::
+
+The 'Definitions' section of an SOP should include definitions of scientific, technical, and procedural terms used throughout the document. Providing clear definitions ensures that all staff members interpret terminology consistently and reduces the risk of misunderstanding. Definitions should also cover any abbreviations or acronyms that are specific to the SOP.
+
+This section may include:
+
+- **Technical and scientific terms:** Terms that a new member of staff may not know.
+- **Abbreviations and acronyms:** e.g. LIMS, QC, FASTQ.
+- **Terms with a local meaning:** Words such as "run", "batch" or "worklist" where the laboratory uses them in a particular way.
+- **Shared glossary:** Where the organisation keeps a controlled glossary, refer to it rather than repeating its definitions.
+
+:::{tip}
+Present definitions as a table in alphabetical order, so they are easy to scan.
+:::
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px01_receipt.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
 
-```{include} example_training.md
+```{include} example_px03_library.md
 ```
 
 :::
 
-:::{dropdown} 🌌 Galaxy Training Procedure
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-```{include} example_galaxy.md
+```{include} example_px06_analysis.md
 ```
 
 :::
 
-:::{dropdown} 🧪 Laboratory Procedure
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` PX-08 · Report authorisation
 
-```{include} example_lab.md
+```{include} example_px08_authorisation.md
 ```
 
 :::
 
-:::{dropdown} 💻 Code Update & Review Procedure
+:::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
 
-```{include} example_code_review.md
+```{include} example_px_code_review.md
+```
+
+:::
+
+:::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
+
+```{include} example_px_training.md
 ```
 
 :::

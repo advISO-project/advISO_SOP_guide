@@ -1,48 +1,52 @@
 # Interferences & Limitations
 
-This section should outline any factors that may affect the reliability, accuracy, or applicability of the procedure. Identifying interferences and limitations helps ensure that results are interpreted correctly and that the procedure is used within its validated scope.
+:::{admonition} Optional
+:class: block-optional
+
+Include this section if the procedure needs it. For example, where known factors could affect the reliability, accuracy or applicability of the procedure.
+:::
+
+The 'Interferences & Limitations' section of an SOP should outline any factors that may affect the reliability, accuracy, or applicability of the procedure. Identifying interferences and limitations helps ensure that results are interpreted correctly and that the procedure is used within its validated scope.
 
 This section may include:
 
-> - **Detection or Performance Limits:** Define the boundaries of the procedure’s capability (e.g. sensitivity, specificity, minimum/maximum measurable values, or operational thresholds).
-> - **Interfering Factors:** List any substances, conditions, or external influences that may compromise performance. Examples include contaminants, environmental conditions, equipment variability, or data quality issues.
-> - **Dependencies:** Note any reliance on tools, equipment, software, reagents, or personnel expertise that could introduce limitations or compatibility concerns.
+- **Detection or Performance Limits:** Define the boundaries of the procedure’s capability (e.g. sensitivity, specificity, minimum/maximum measurable values, or operational thresholds).
+- **Interfering Factors:** List any substances, conditions, or external influences that may compromise performance. Examples include contaminants, environmental conditions, equipment variability, or data quality issues.
+- **Dependencies:** Note any reliance on tools, equipment, software, reagents, or personnel expertise that could introduce limitations or compatibility concerns.
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px01_receipt.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
 
-```{include} example_training.md
+```{include} example_px03_library.md
 ```
 
 :::
 
-:::{dropdown} 🌌 Galaxy Training Procedure
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-```{include} example_galaxy.md
+```{include} example_px06_analysis.md
 ```
 
 :::
 
-:::{dropdown} 🧪 Laboratory Procedure
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` PX-08 · Report authorisation
 
-```{include} example_lab.md
+```{include} example_px08_authorisation.md
 ```
 
 :::
 
-:::{dropdown} 💻 Code Update & Review Procedure
+:::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
 
-```{include} example_code_review.md
+```{include} example_px_training.md
 ```
 
 :::

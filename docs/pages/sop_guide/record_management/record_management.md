@@ -1,52 +1,62 @@
+(sop-guide-record-management)=
+
 # Record Management
 
-:::{important}
-This section should be included in SOPs where records are generated during the procedure.
+:::{admonition} Optional
+:class: block-optional
+
+Include this section if the procedure needs it. It should be included where records are generated during the procedure.
 :::
 
-The 'Record management' section of an SOP should detail the process for reviewing and authorising records produced as part of the procedure. Example records may include: audit logs, training logs, approval forms etc.
+The 'Record Management' section of an SOP should describe the records produced by the procedure and how they are created, reviewed, stored and retained. Example records may include run logs, pipeline execution reports, audit logs, training logs and approval forms.
 
 This section may include:
 
-- **Record procedure:** Outline the steps for preparing and authorising new records, including required documentation, approval processes, and communication channels.
-- **Reporting format:** Define the standard format for the record.
-- **Responsibilities:** Define who is responsible for each step of record management.
+- **Records produced:** Which records the procedure generates, and where each is created (e.g. LIMS, eQMS, pipeline output).
+- **Review and authorisation:** How records are checked and, where needed, signed off.
+- **Storage and retention:** Where records and data are stored, how long they are kept, and how they are securely disposed of.
+- **Traceability:** How records link back to the sample, run, software versions or staff involved.
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px01_receipt.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
 
-```{include} example_training.md
+```{include} example_px03_library.md
 ```
 
 :::
 
-:::{dropdown} 🌌 Galaxy Training Procedure
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-```{include} example_galaxy.md
+```{include} example_px06_analysis.md
 ```
 
 :::
 
-:::{dropdown} 🧪 Laboratory Procedure
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` PX-08 · Report authorisation
 
-```{include} example_lab.md
+```{include} example_px08_authorisation.md
 ```
 
 :::
 
-:::{dropdown} 💻 Code Update & Review Procedure
+:::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
 
-```{include} example_code_review.md
+```{include} example_px_code_review.md
+```
+
+:::
+
+:::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
+
+```{include} example_px_training.md
 ```
 
 :::

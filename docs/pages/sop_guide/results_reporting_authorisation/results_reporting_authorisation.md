@@ -1,10 +1,12 @@
 # Result Reporting & Authorisation
 
-:::{important}
-This section should be included in SOPs where results are reported to internal or external stakeholders.
+:::{admonition} Optional
+:class: block-optional
+
+Include this section if the procedure needs it. It should be included where results are reported to internal or external stakeholders.
 :::
 
-The *'Result Reporting & Authorisation'* section of an SOP should detail the process for authorising and the subsequent release of results generated during the procedure.
+The 'Result Reporting & Authorisation' section of an SOP should detail the process for authorising and the subsequent release of results generated during the procedure.
 
 This section may include:
 
@@ -12,7 +14,7 @@ This section may include:
 - **Responsibilities:** Define who is responsible for each step of the reporting procedure.
 - **Reporting format:** Define the standard format for reporting.
 - **Authorisation:** Define how reports are authorised prior to release, specify:
-  : - when authorisation is required (e.g. all results or only when a specific result is generated such as the identification of a resistance or pathogenetic mutation);
+  : - when authorisation is required (e.g. all results or only when a specific result is generated such as the identification of a resistance or pathogenic mutation);
     - how authorisation is documented;
     - what conditions must be met before authorisation can be granted.
 - **Recipients:** Define who the intended recipients of the report are e.g. the requesting clinician, outbreak analyst etc.
@@ -22,39 +24,16 @@ This section may include:
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px06_analysis.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` PX-08 · Report authorisation
 
-```{include} example_training.md
-```
-
-:::
-
-:::{dropdown} 🌌 Galaxy Training Procedure
-
-```{include} example_galaxy.md
-```
-
-:::
-
-:::{dropdown} 🧪 Laboratory Procedure
-
-```{include} example_lab.md
-```
-
-:::
-
-:::{dropdown} 💻 Code Update & Review Procedure
-
-```{include} example_code_review.md
+```{include} example_px08_authorisation.md
 ```
 
 :::

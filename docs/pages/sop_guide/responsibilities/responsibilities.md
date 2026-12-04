@@ -1,7 +1,9 @@
 # Roles & Responsibilities
 
-:::{important}
-This section is a fundamental building block of any SOP
+:::{admonition} Required
+:class: block-required
+
+Include this section in every SOP.
 :::
 
 The 'Roles & Responsibilities' section of an SOP outlines the specific duties and accountability of individuals or teams involved in the execution, oversight, and authorisation of the procedure. Role titles (e.g. Bioinformatician, Lab Technician, Quality Manager, Head of Laboratory etc) should be used rather than individual names to ensure the SOP remains current even when staff change.
@@ -13,40 +15,44 @@ Depending on the procedure, this section should describe:
 
 ---
 
-```{rubric} Example content:
-```
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px01_receipt.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
 
-```{include} example_training.md
+```{include} example_px03_library.md
 ```
 
 :::
 
-:::{dropdown} 🌌 Galaxy Training Procedure
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-```{include} example_galaxy.md
+```{include} example_px06_analysis.md
 ```
 
 :::
 
-:::{dropdown} 🧪 Laboratory Procedure
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` PX-08 · Report authorisation
 
-```{include} example_lab.md
+```{include} example_px08_authorisation.md
 ```
 
 :::
 
-:::{dropdown} 💻 Code Update & Review Procedure
+:::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
 
-```{include} example_code_review.md
+```{include} example_px_code_review.md
+```
+
+:::
+
+:::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
+
+```{include} example_px_training.md
 ```
 
 :::

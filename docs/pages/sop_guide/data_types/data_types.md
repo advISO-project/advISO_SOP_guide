@@ -1,10 +1,14 @@
+(sop-guide-data-types)=
+
 # Data Type & Analysis Selection
 
-:::{important}
-This section should be included in SOPs where data is analysed or passes through a computational pipeline.
+:::{admonition} Pick one
+:class: block-pick
+
+Use **either** this section, where data is analysed or passes through a computational pipeline, **or** {ref}`Specimen Type & Test Selection <sop-guide-sample-types>`, where specimens are handled directly. If neither applies, leave both out.
 :::
 
-This section of an SOP should define the types of input the procedure is validated to process and explain how data characteristics determine the choice of analysis methods, tools, and parameters.
+The 'Data Type & Analysis Selection' section of an SOP should define the types of input the procedure is validated to process and explain how data characteristics determine the choice of analysis methods, tools, and parameters.
 
 This section may include:
 
@@ -14,39 +18,9 @@ This section may include:
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
-```
-
-:::
-
-:::{dropdown} 👩‍🔬 Staff Training Procedure
-
-```{include} example_training.md
-```
-
-:::
-
-:::{dropdown} 🌌 Galaxy Training Procedure
-
-```{include} example_galaxy.md
-```
-
-:::
-
-:::{dropdown} 🧪 Laboratory Procedure
-
-```{include} example_lab.md
-```
-
-:::
-
-:::{dropdown} 💻 Code Update & Review Procedure
-
-```{include} example_code_review.md
+```{include} example_px06_analysis.md
 ```
 
 :::

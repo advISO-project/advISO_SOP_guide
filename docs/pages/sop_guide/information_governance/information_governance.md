@@ -1,55 +1,62 @@
 # Information Governance
 
-:::{important}
-This section must be included in SOPs where data containing personally identifiable information (PII), or other sensitive information is accessed, generated, or stored.
+:::{admonition} Optional
+:class: block-optional
+
+Include this section if the procedure needs it. It must be included where personally identifiable information (PII), or other sensitive information, is accessed, generated or stored.
 :::
 
-The *'Information Governance'* section of an SOP should describe how information generated, accessed, or stored during a procedure is managed in compliance with institutional policies, legal requirements, and ethical standards. Depending on the procedure, this may include:
+The 'Information Governance' section of an SOP should describe how information generated, accessed, or stored during a procedure is managed in compliance with institutional policies, legal requirements, and ethical standards. Depending on the procedure, this may include:
 
 - **Data Protection & Privacy:** Specify how personal or sensitive data is handled in line with relevant regulations (e.g. GDPR in the UK/EU, HIPAA in the US etc).
 - **Genetic Data Governance:** Define how genomic sequences, variant data, and metadata are stored, anonymised, and shared.
 - **Confidentiality:** Define who has access to the information and how confidentiality is maintained.
 - **Access Control:** State what permissions, accounts, or authentication are required to access data or systems.
-- **Retention & Disposal:** Outline how long data must be retained and the approved methods for secure disposal.
+- **Retention & Disposal:** Note any legal or policy requirements that apply to retaining or disposing of sensitive information. Retention periods and storage are described in the {ref}`Record Management <sop-guide-record-management>` section.
 - **Audit & Traceability:** Describe how information use is logged, monitored, and traceable for compliance purposes.
 - **Ethical Use:** Ensure information is used only for its intended purpose (e.g. surveillance, diagnostics, research) and in accordance with institutional policies.
 - **Third-Party Systems:** Identify any external platforms or services used (e.g. NCBI).
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px01_receipt.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
 
-```{include} example_training.md
+```{include} example_px03_library.md
 ```
 
 :::
 
-:::{dropdown} 🌌 Galaxy Training Procedure
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-```{include} example_galaxy.md
+```{include} example_px06_analysis.md
 ```
 
 :::
 
-:::{dropdown} 🧪 Laboratory Procedure
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` PX-08 · Report authorisation
 
-```{include} example_lab.md
+```{include} example_px08_authorisation.md
 ```
 
 :::
 
-:::{dropdown} 💻 Code Update & Review Procedure
+:::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
 
-```{include} example_code_review.md
+```{include} example_px_code_review.md
+```
+
+:::
+
+:::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
+
+```{include} example_px_training.md
 ```
 
 :::

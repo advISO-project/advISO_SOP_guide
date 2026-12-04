@@ -2,11 +2,13 @@
 
 # Resources & Tools
 
-:::{important}
-Use **either** the *Resources & Tools* section (for desk-based procedures) **or** the {ref}`Equipment & Reagents <sop-guide-equipment-reagents>` section (for laboratory procedures).
+:::{admonition} Pick one
+:class: block-pick
+
+Use **either** this section, for desk-based procedures such as bioinformatics analysis, **or** {ref}`Equipment & Reagents <sop-guide-equipment-reagents>`, for laboratory procedures.
 :::
 
-This section should list all resources and tools required to carry out the procedure. It ensures that users have access to the necessary infrastructure, information, and permissions before starting.
+The 'Resources & Tools' section of an SOP should list all resources and tools required to carry out the procedure. It ensures that users have access to the necessary infrastructure, information, and permissions before starting.
 
 Depending on the procedure, this may include:
 
@@ -18,39 +20,37 @@ Depending on the procedure, this may include:
 
 ---
 
-**Example content:**
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
 
-:::{dropdown} 🧬 Bioinformatics QC Procedure
-
-```{include} example_bioinformatics.md
+```{include} example_px01_receipt.md
 ```
 
 :::
 
-:::{dropdown} 👩‍🔬 Staff Training Procedure
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
 
-```{include} example_training.md
+```{include} example_px06_analysis.md
 ```
 
 :::
 
-:::{dropdown} 🌌 Galaxy Training Procedure
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` PX-08 · Report authorisation
 
-```{include} example_galaxy.md
+```{include} example_px08_authorisation.md
 ```
 
 :::
 
-:::{dropdown} 🧪 Laboratory Procedure
+:::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
 
-```{include} example_lab.md
+```{include} example_px_code_review.md
 ```
 
 :::
 
-:::{dropdown} 💻 Code Update & Review Procedure
+:::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
 
-```{include} example_code_review.md
+```{include} example_px_training.md
 ```
 
 :::
