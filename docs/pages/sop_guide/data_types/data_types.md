@@ -18,9 +18,9 @@ This section may include:
 
 ---
 
-:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` SX-06 · Bioinformatics analysis
 
-```{include} example_px06_analysis.md
+```{include} example_sx06_analysis.md
 ```
 
 :::

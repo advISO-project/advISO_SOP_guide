@@ -17,30 +17,30 @@ This section may include:
 
 ---
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` SX-03 · Library preparation
 
-```{include} example_px03_library.md
+```{include} example_sx03_library.md
 ```
 
 :::
 
-:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` SX-06 · Bioinformatics analysis
 
-```{include} example_px06_analysis.md
+```{include} example_sx06_analysis.md
 ```
 
 :::
 
 :::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
 
-```{include} example_px_code_review.md
+```{include} example_sx_code_review.md
 ```
 
 :::
 
 :::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
 
-```{include} example_px_training.md
+```{include} example_sx_training.md
 ```
 
 :::

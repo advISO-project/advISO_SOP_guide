@@ -23,44 +23,44 @@ Even procedures that appear low-risk (e.g. administrative or computational tasks
 
 ---
 
-:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` SX-01 · Sample receipt
 
-```{include} example_px01_receipt.md
+```{include} example_sx01_receipt.md
 ```
 
 :::
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` SX-03 · Library preparation
 
-```{include} example_px03_library.md
+```{include} example_sx03_library.md
 ```
 
 :::
 
-:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` PX-06 · Bioinformatics analysis
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` SX-06 · Bioinformatics analysis
 
-```{include} example_px06_analysis.md
+```{include} example_sx06_analysis.md
 ```
 
 :::
 
-:::{dropdown} {octicon}`person;1.2em;sd-mr-1` PX-08 · Report authorisation
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` SX-08 · Report authorisation
 
-```{include} example_px08_authorisation.md
+```{include} example_sx08_authorisation.md
 ```
 
 :::
 
 :::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
 
-```{include} example_px_code_review.md
+```{include} example_sx_code_review.md
 ```
 
 :::
 
 :::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
 
-```{include} example_px_training.md
+```{include} example_sx_training.md
 ```
 
 :::

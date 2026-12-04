@@ -18,9 +18,9 @@ This section may include:
 
 ---
 
-:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` SX-01 · Sample receipt
 
-```{include} example_px01_receipt.md
+```{include} example_sx01_receipt.md
 ```
 
 :::

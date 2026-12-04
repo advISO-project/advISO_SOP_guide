@@ -21,16 +21,16 @@ Depending on the procedure, this may include:
 
 ---
 
-:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` PX-01 · Sample receipt
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` SX-01 · Sample receipt
 
-```{include} example_px01_receipt.md
+```{include} example_sx01_receipt.md
 ```
 
 :::
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` PX-03 · Library preparation
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` SX-03 · Library preparation
 
-```{include} example_px03_library.md
+```{include} example_sx03_library.md
 ```
 
 :::
