@@ -2,17 +2,17 @@
 
 To show how each building block looks in practice, every example SOP in this guide is drawn from a single fictional case study, introduced below:
 
-(case-study-pathogen-x)=
-## Pathogen X
+(case-study-service-x)=
+## Service X
 
 ```{raw} html
-<style>#case-study-pathogen-x + h2 { position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }</style>
+<style>#case-study-service-x + h2 { position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }</style>
 <div class="px-intro">
-  <img src="../../_static/images/pathogen_x_logo.svg" alt="Pathogen X" class="px-intro-logo">
+  <img src="../../_static/images/service_x_logo.svg" alt="Service X" class="px-intro-logo">
   <hr class="px-intro-divider">
   <div class="px-intro-story">
-    <p>Pathogen X first emerged a few years ago, causing outbreaks of serious infection across the region. Treatment with Drug A brought the early outbreaks under control, but strains resistant to it soon began to spread, and some lineages were linked to clusters of cases that were hard to treat.</p>
-    <p>Culture-based resistance testing took weeks, which was too slow to guide treatment or to track outbreaks as they unfolded. The regional laboratory was therefore asked to set up a new whole-genome sequencing service. It predicts resistance within days and assigns each sample to a lineage, so outbreaks can be followed in near real time.</p>
+    <p>A few years ago, a pathogen began causing outbreaks of serious infection across the region. Treatment with Drug A brought the early outbreaks under control, but strains resistant to it soon began to spread, and some lineages were linked to clusters of cases that were hard to treat.</p>
+    <p>Existing resistance testing took weeks, which was too slow to guide treatment or to track outbreaks as they unfolded. The regional laboratory was therefore asked to set up a new whole-genome sequencing service, Service X. It predicts resistance within days and assigns each sample to a lineage, so outbreaks can be followed in near real time.</p>
     <p>The laboratory is accredited to <a href="https://www.iso.org/standard/76677.html" target="_blank" rel="noopener">ISO 15189</a>, and the new service is to be brought within its scope of accreditation. That meant writing SOPs for every step, from the moment a sample arrives to the moment a report is released, many of them for procedures the laboratory had never documented before. This guide follows that work.</p>
   </div>
   <dl class="px-facts">
@@ -23,7 +23,7 @@ To show how each building block looks in practice, every example SOP in this gui
     <div><dt>Sample journey</dt><dd>Ten steps, from request to report</dd></div>
     <div><dt>Examples</dt><dd>Six SOPs, used throughout this guide</dd></div>
   </dl>
-  <p class="px-intro-note">While Pathogen X is not real, the procedures documented are loosely based on real procedures used within ISO-accredited laboratories.</p>
+  <p class="px-intro-note">While Service X and the pathogen it tests for are not real, the procedures documented are loosely based on real procedures used within ISO-accredited laboratories.</p>
 </div>
 <style>
 .px-intro { background:#E7F0F7; border-radius:12px; padding:20px 24px; margin:8px 0 24px; }
@@ -42,13 +42,13 @@ To show how each building block looks in practice, every example SOP in this gui
 </style>
 ```
 
-Pathogen X is used across the advISO guide series, so the same laboratory, steps and documents appear in the [Audit Guide](https://adviso-audit-guide.readthedocs.io/), the [Competency Guide](https://adviso-competency-guide.readthedocs.io/) and the [Validation Guide](https://adviso-validation-guide.readthedocs.io/).
+Service X is used across the advISO guide series, so the same laboratory, steps and documents appear in the [Audit Guide](https://adviso-audit-guide.readthedocs.io/), the [Competency Guide](https://adviso-competency-guide.readthedocs.io/) and the [Validation Guide](https://adviso-validation-guide.readthedocs.io/).
 
 ---
 
 ## The laboratory
 
-Pathogen X is tested in a clinical pathogen genomics laboratory accredited to ISO 15189. Responsibility for the test is shared across four teams, supported by a quality team that runs the document control system.
+Service X is run by a clinical pathogen genomics laboratory accredited to ISO 15189. Responsibility for the service is shared across four teams, supported by a quality team that runs the document control system.
 
 ::::{grid} 1 2 2 2
 :gutter: 2
@@ -78,48 +78,48 @@ Interpret the results in clinical context, and prepare and authorise the clinica
 
 ## The test at a glance
 
-A clinician requests Pathogen X sequencing to help decide how to treat a patient. The laboratory sequences the pathogen's genome using the Illumina MiSeq i100 platform, and a bioinformatics pipeline turns the raw reads into a consensus sequence, assigns a lineage, and predicts resistance. These are interpreted, authorised and returned to the requesting clinician as a clinical report.
+A clinician requests Service X sequencing to help decide how to treat a patient. The laboratory sequences the pathogen's genome using the Illumina MiSeq i100 platform, and a bioinformatics pipeline turns the raw reads into a consensus sequence, assigns a lineage, and predicts resistance. These are interpreted, authorised and returned to the requesting clinician as a clinical report.
 
-```{figure} ../../_static/images/pathogen_x_overview.*
-:alt: The Pathogen X test in five stages - request from the clinician; sample receipt by sample reception; sequencing in the wet laboratory; analysis by bioinformatics; interpretation and reporting by the clinical scientists.
+```{figure} ../../_static/images/service_x_overview.*
+:alt: The Service X test in five stages - request from the clinician; sample receipt by sample reception; sequencing in the wet laboratory; analysis by bioinformatics; interpretation and reporting by the clinical scientists.
 :width: 100%
 :align: center
 
-*Figure 1:* The Pathogen X test in five stages, from the clinician's request to the clinical report.
+*Figure 1:* The Service X test in five stages, from the clinician's request to the clinical report.
 ```
 
 ---
 
 ## The sample journey
 
-The sample journey is made up of ten steps, numbered PX-01 to PX-10. Each change of column in the diagram is a handoff from one team to another.
+The sample journey is made up of ten steps, numbered SX-01 to SX-10. Each change of column in the diagram is a handoff from one team to another.
 
-```{figure} ../../_static/images/pathogen_x_sample_journey.*
-:alt: Swimlane diagram of the ten Pathogen X steps across sample reception, the wet laboratory, bioinformatics and clinical scientists, grouped into pre-examination, examination and post-examination phases.
+```{figure} ../../_static/images/service_x_sample_journey.*
+:alt: Swimlane diagram of the ten Service X steps across sample reception, the wet laboratory, bioinformatics and clinical scientists, grouped into pre-examination, examination and post-examination phases.
 :width: 100%
 :align: center
 
-*Figure 2:* The Pathogen X sample journey. Each step is coloured by the team that owns it.
+*Figure 2:* The Service X sample journey. Each step is coloured by the team that owns it.
 ```
 
 :::{dropdown} What happens at each step
-1. **PX-01 Request and sample receipt.** The request is checked, the sample is assessed against the acceptance criteria and it is registered in LIMS.
-2. **PX-02 Nucleic acid extraction.** Nucleic acid is extracted from the sample and quantified.
-3. **PX-03 Library preparation.** Illumina sequencing libraries are prepared and indexed.
-4. **PX-04 Sequencing and run QC.** The libraries are sequenced and the run is checked against run-level QC.
-5. **PX-05 Sequence data receipt.** FASTQ files are transferred to the bioinformatics cluster and checked for completeness and integrity.
-6. **PX-06 Bioinformatics analysis.** The pipeline runs read QC, assembly, variant calling, resistance prediction, lineage assignment and results QC, then produces an analytical report.
-7. **PX-07 Interpretation.** A clinical scientist interprets the results and drafts the clinical report.
-8. **PX-08 Authorisation.** A second clinical scientist checks and authorises the report.
-9. **PX-09 Report release.** The authorised report is released to the requesting clinician.
-10. **PX-10 Storage and archival.** Sequence data and results are stored and archived under the retention policy.
+1. **SX-01 Request and sample receipt.** The request is checked, the sample is assessed against the acceptance criteria and it is registered in LIMS.
+2. **SX-02 Nucleic acid extraction.** Nucleic acid is extracted from the sample and quantified.
+3. **SX-03 Library preparation.** Illumina sequencing libraries are prepared and indexed.
+4. **SX-04 Sequencing and run QC.** The libraries are sequenced and the run is checked against run-level QC.
+5. **SX-05 Sequence data receipt.** FASTQ files are transferred to the bioinformatics cluster and checked for completeness and integrity.
+6. **SX-06 Bioinformatics analysis.** The pipeline runs read QC, assembly, variant calling, resistance prediction, lineage assignment and results QC, then produces an analytical report.
+7. **SX-07 Interpretation.** A clinical scientist interprets the results and drafts the clinical report.
+8. **SX-08 Authorisation.** A second clinical scientist checks and authorises the report.
+9. **SX-09 Report release.** The authorised report is released to the requesting clinician.
+10. **SX-10 Storage and archival.** Sequence data and results are stored and archived under the retention policy.
 :::
 
 ---
 
 ## Beyond the sample journey
 
-Not every procedure a laboratory must document follows a sample. As noted in the {doc}`introduction`, SOPs are also needed for procedures such as staff training, code review and validation. At Pathogen X, bioinformatics in particular depends on accessory processes that keep the pipeline reliable. These need SOPs too. Examples include:
+Not every procedure a laboratory must document follows a sample. As noted in the {doc}`introduction`, SOPs are also needed for procedures such as staff training, code review and validation. In Service X, bioinformatics in particular depends on accessory processes that keep the pipeline reliable. These need SOPs too. Examples include:
 
 ::::{grid} 2 3 3 3
 :gutter: 2
@@ -184,45 +184,45 @@ Six of the laboratory's SOPs are used as examples throughout this guide: one fro
 
 :::{grid-item-card} {octicon}`inbox;1.4em;sd-mr-1` Sample receipt
 :class-card: card-accent accent-purple
-**PX-01**. Checking and registering requests and samples.
+**SX-01**. Checking and registering requests and samples.
 +++
-PX-PRE-SOP-001 · Sample reception
+SX-PRE-SOP-001 · Sample reception
 :::
 
 :::{grid-item-card} {octicon}`beaker;1.4em;sd-mr-1` Library preparation
 :class-card: card-accent accent-green
-**PX-03**. Preparing Illumina libraries from extracts.
+**SX-03**. Preparing Illumina libraries from extracts.
 +++
-PX-LAB-SOP-003 · Wet laboratory
+SX-LAB-SOP-003 · Wet laboratory
 :::
 
 :::{grid-item-card} {octicon}`cpu;1.4em;sd-mr-1` Bioinformatics analysis
 :class-card: card-accent accent-blue
-**PX-06**. Running the pipeline and checking results QC.
+**SX-06**. Running the pipeline and checking results QC.
 +++
-PX-BIO-SOP-002 · Bioinformatics
+SX-BIO-SOP-002 · Bioinformatics
 :::
 
 :::{grid-item-card} {octicon}`person;1.4em;sd-mr-1` Report authorisation
 :class-card: card-accent accent-orange
-**PX-08**. Checking and authorising the clinical report.
+**SX-08**. Checking and authorising the clinical report.
 +++
-PX-CS-SOP-002 · Clinical scientists
+SX-CS-SOP-002 · Clinical scientists
 :::
 
 :::{grid-item-card} {octicon}`git-pull-request;1.4em;sd-mr-1` Pipeline code review
 :class-card: card-accent accent-slate
 **Accessory**. Raising, making and reviewing code changes.
 +++
-PX-BIO-SOP-004 · Bioinformatics
+SX-BIO-SOP-004 · Bioinformatics
 :::
 
 :::{grid-item-card} {octicon}`mortar-board;1.4em;sd-mr-1` Staff training and competency
 :class-card: card-accent accent-slate
 **Accessory**. Training staff and signing off their competency.
 +++
-PX-BIO-SOP-009 · Bioinformatics
+SX-BIO-SOP-009 · Bioinformatics
 :::
 ::::
 
-Each example is written to the standard this guide recommends: a member of staff trained in the general skills, but new to the Pathogen X laboratory, should be able to follow it without asking anyone.
+Each example is written to the standard this guide recommends: a member of staff trained in the general skills, but new to the Service X laboratory, should be able to follow it without asking anyone.

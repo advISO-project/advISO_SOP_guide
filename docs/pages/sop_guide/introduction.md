@@ -81,8 +81,8 @@ In the following pages we will introduce:
 How SOPs can be built from a standard set of building block sections, choosing only those each procedure needs.
 :::
 
-:::{grid-item-card} {octicon}`beaker;1.2em` Case study: Pathogen X
-:link: case-study-pathogen-x
+:::{grid-item-card} {octicon}`beaker;1.2em` Case study: Service X
+:link: case-study-service-x
 :link-type: ref
 :class-card: card-accent accent-green
 

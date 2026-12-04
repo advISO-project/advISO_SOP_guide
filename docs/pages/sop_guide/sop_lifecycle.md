@@ -41,9 +41,9 @@ Review comments, and how each was resolved, should be recorded.
 
 **In use.** Once authorised, the new version is published in the document management system and the previous version is withdrawn at the same time, so that only one version is ever in use.
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen X example
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Service X example
 
-When the Pathogen X laboratory wrote its pipeline code review SOP (PX-BIO-SOP-004):
+When the Service X laboratory wrote its pipeline code review SOP (SX-BIO-SOP-004):
 
 - **Draft:** a bioinformatician who maintains the pipeline wrote the first draft, then followed it to review a real merge request.
 - **Review:** a second bioinformatician checked it against the team's Git workflow, and a newly trained bioinformatician checked they could follow it unaided.
@@ -59,12 +59,12 @@ Every controlled document needs a unique **document index**. The index is how th
 
 Throughout this guide we have used the following structure: a service prefix, an owning team, a document type and a sequential number (Figure 2).
 
-```{figure} ../../_static/images/px_document_index.svg
+```{figure} ../../_static/images/sx_document_index.svg
 :align: center
-:alt: The Pathogen X document index PX-BIO-SOP-002 is made of four parts. PX is the service, BIO the owning team, SOP the document type and 002 the next free number for that team and document type.
+:alt: The Service X document index SX-BIO-SOP-002 is made of four parts. SX is the service, BIO the owning team, SOP the document type and 002 the next free number for that team and document type.
 :width: 100%
 
-*Figure 2:* How the Pathogen X document index PX-BIO-SOP-002 is built.
+*Figure 2:* How the Service X document index SX-BIO-SOP-002 is built.
 ```
 
 This structure is for illustrative purposes. Other conventions are also okay, so long as the index is:
@@ -114,18 +114,18 @@ The laboratory should keep a **document register** listing every controlled docu
 
 Each SOP should also show its index, version, date of authorisation and next review date on every page, usually in the header or footer, so a printed or downloaded copy can be checked against the register.
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen X example
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Service X example
 
-An extract from the Pathogen X document register.
+An extract from the Service X document register.
 
 | Index | Title | Version | Owner | Next review |
 |---|---|---|---|---|
-| PX-PRE-SOP-001 | Pathogen X request and sample receipt | 1.2 | Sample reception lead | 03/2027 |
-| PX-LAB-SOP-003 | Pathogen X Illumina library preparation | 2.0 | Wet laboratory lead | 09/2027 |
-| PX-BIO-SOP-002 | Pathogen X bioinformatics analysis | 3.1 | Lead bioinformatician | 06/2027 |
-| PX-BIO-SOP-004 | Pipeline code review | 1.0 | Lead bioinformatician | 01/2028 |
-| PX-BIO-SOP-009 | Bioinformatics staff training and competency | 1.1 | Lead bioinformatician | 11/2027 |
-| PX-CS-SOP-002 | Pathogen X report authorisation | 2.2 | Consultant clinical scientist | 04/2027 |
+| SX-PRE-SOP-001 | Service X request and sample receipt | 1.2 | Sample reception lead | 03/2027 |
+| SX-LAB-SOP-003 | Service X Illumina library preparation | 2.0 | Wet laboratory lead | 09/2027 |
+| SX-BIO-SOP-002 | Service X bioinformatics analysis | 3.1 | Lead bioinformatician | 06/2027 |
+| SX-BIO-SOP-004 | Pipeline code review | 1.0 | Lead bioinformatician | 01/2028 |
+| SX-BIO-SOP-009 | Bioinformatics staff training and competency | 1.1 | Lead bioinformatician | 11/2027 |
+| SX-CS-SOP-002 | Service X report authorisation | 2.2 | Consultant clinical scientist | 04/2027 |
 :::
 
 ---
@@ -170,13 +170,13 @@ Overdue reviews are a common audit finding. Each SOP should have a named owner, 
 
 When an SOP is withdrawn, usually as the outcome of a periodic review, or replaced by a new version, it should be removed from use straight away and marked as obsolete. A copy should be kept for the period set by the laboratory's retention policy, so that past work can be traced back to the procedure that was in use at the time. Its index is not reused.
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen X example
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Service X example
 
 A new version of the resistance catalogue is released.
 
-1. A bioinformatician raises a change request against PX-BIO-SOP-002, as the SOP's Resources and Tools section lists the catalogue version.
+1. A bioinformatician raises a change request against SX-BIO-SOP-002, as the SOP's Resources and Tools section lists the catalogue version.
 2. The lead bioinformatician assesses it. The catalogue update needs verifying before use, and the new version changes no steps in the procedure, so it is classed as a minor change.
-3. Once the verification is complete, the pipeline release using the new catalogue is code reviewed under PX-BIO-SOP-004. At the same time, the SOP is updated from version 3.1 to 3.2.
+3. Once the verification is complete, the pipeline release using the new catalogue is code reviewed under SX-BIO-SOP-004. At the same time, the SOP is updated from version 3.1 to 3.2.
 4. A second bioinformatician reviews the SOP, the lead bioinformatician authorises it, and the release and SOP are put into use together.
 5. The change is recorded in the SOP's change history.
 :::

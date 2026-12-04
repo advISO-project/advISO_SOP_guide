@@ -1,6 +1,6 @@
 ## Other guides in this series
 
-This guide is part of the advISO Guide Series. Each guide covers a different part of accrediting bioinformatics services, all built around the same Pathogen X case study.
+This guide is part of the advISO Guide Series. Each guide covers a different part of accrediting bioinformatics services, all built around the same Service X case study.
 
 ```{raw} html
 <div class="asp">
