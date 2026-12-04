@@ -202,9 +202,8 @@ details.sd-dropdown .wy-table-responsive table th {{
 .rst-content .sx-lab > p:first-child > strong:only-child {{ color: #2E8A5B; }}
 .rst-content .sx-bio > p:first-child > strong:only-child {{ color: #1D6492; }}
 .rst-content .sx-cs > p:first-child > strong:only-child {{ color: #C25A16; }}
-.sx-src a.sx-src-link code {{ color: #7A3E9D !important; text-decoration: underline; text-underline-offset: 2px; }}
-.sx-src a.sx-src-link:hover code {{ background: #F4EEF8 !important; }}
-.sx-src a.sx-src-dl {{ margin-left: auto; font-size: 95%; color: #7A3E9D; white-space: nowrap; }}
+.rst-content .sx-src a.sx-src-dl {{ margin-left: auto; font-size: 95%; font-weight: 600; color: #7A3E9D; background: #F4EEF8; border: 1px solid #D9C6E6; border-radius: 999px; padding: 3px 12px; white-space: nowrap; text-decoration: none; }}
+.rst-content .sx-src a.sx-src-dl:hover {{ background: #7A3E9D; border-color: #7A3E9D; color: #fff; }}
 .sx-src a.sx-src-dl::before {{ content: "\\2193\\00a0"; }}
 """)
 
