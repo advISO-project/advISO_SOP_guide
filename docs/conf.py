@@ -197,6 +197,11 @@ details.sd-dropdown .wy-table-responsive table th {{
 .rst-content .sx-lab p.rubric.sx-sub {{ color: #2E8A5B; }}
 .rst-content .sx-bio p.rubric.sx-sub {{ color: #1D6492; }}
 .rst-content .sx-cs p.rubric.sx-sub {{ color: #C25A16; }}
+.rst-content .sx-extract > p:first-child > strong:only-child {{ color: #5B6472; font-size: 112%; }}
+.rst-content .sx-pre > p:first-child > strong:only-child {{ color: #7A3E9D; }}
+.rst-content .sx-lab > p:first-child > strong:only-child {{ color: #2E8A5B; }}
+.rst-content .sx-bio > p:first-child > strong:only-child {{ color: #1D6492; }}
+.rst-content .sx-cs > p:first-child > strong:only-child {{ color: #C25A16; }}
 .sx-src a.sx-src-link code {{ color: #7A3E9D !important; text-decoration: underline; text-underline-offset: 2px; }}
 .sx-src a.sx-src-link:hover code {{ background: #F4EEF8 !important; }}
 .sx-src a.sx-src-dl {{ margin-left: auto; font-size: 95%; color: #7A3E9D; white-space: nowrap; }}
