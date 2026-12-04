@@ -205,6 +205,14 @@ details.sd-dropdown .wy-table-responsive table th {{
 .rst-content .sx-src a.sx-src-dl {{ margin-left: auto; font-size: 95%; font-weight: 600; color: #7A3E9D; background: #F4EEF8; border: 1px solid #D9C6E6; border-radius: 999px; padding: 3px 12px; white-space: nowrap; text-decoration: none; }}
 .rst-content .sx-src a.sx-src-dl:hover {{ background: #7A3E9D; border-color: #7A3E9D; color: #fff; }}
 .sx-src a.sx-src-dl::before {{ content: "\\2193\\00a0"; }}
+.rst-content .sx-src a.sx-dl-lab {{ color: #2E8A5B; background: #EAF5EE; border-color: #B9DDC9; }}
+.rst-content .sx-src a.sx-dl-lab:hover {{ background: #2E8A5B; border-color: #2E8A5B; color: #fff; }}
+.rst-content .sx-src a.sx-dl-bio {{ color: #1D6492; background: #E8F1F8; border-color: #B8D3E6; }}
+.rst-content .sx-src a.sx-dl-bio:hover {{ background: #1D6492; border-color: #1D6492; color: #fff; }}
+.rst-content .sx-src a.sx-dl-cs {{ color: #C25A16; background: #FBEFE6; border-color: #EECDB5; }}
+.rst-content .sx-src a.sx-dl-cs:hover {{ background: #C25A16; border-color: #C25A16; color: #fff; }}
+.rst-content .sx-src a.sx-dl-acc {{ color: #5B6472; background: #EEF0F3; border-color: #CDD2D9; }}
+.rst-content .sx-src a.sx-dl-acc:hover {{ background: #5B6472; border-color: #5B6472; color: #fff; }}
 """)
 
 _settings_path = os.path.join(os.path.dirname(__file__), '_brand_assets', '_settings.html')
