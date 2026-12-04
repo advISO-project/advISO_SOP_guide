@@ -2,28 +2,37 @@ intro: >
   This guide is a community effort. We are grateful to everyone who has
   contributed their time and expertise to make it better.
 
+# Each person can also have an optional organisation, shown on their card, e.g.
+#   - name: Jo Bloggs
+#     github: jbloggs
+#     organisation: Public Health Wales
+
 authors:
   - name: Ash Sendell-Price
     github: ASendellPrice
+    organisation: Public Health Wales
 
 maintainers:
-  - name: advISO Project
-    github: advISO-project
   - name: Amy Gaskin
     github: aegaskin
+    organisation: Public Health Wales
   - name: Ash Sendell-Price
     github: ASendellPrice
+    organisation: Public Health Wales
 
 contributors:
-  - name: advISO Project
-    github: advISO-project
   - name: Amy Gaskin
     github: aegaskin
+    organisation: Public Health Wales
   - name: Ash Sendell-Price
     github: ASendellPrice
+    organisation: Public Health Wales
   - name: Kevin Howe
     github: khowe
+    organisation: Wellcome Sanger Institute
   - name: Dominique Anderson
     github: Dominique0804
+    organisation: SANBI
   - name: Sibongiseni Msipa
     github: Lateyshia
+    organisation: SANBI
