@@ -101,17 +101,46 @@ The sample journey is made up of ten steps, numbered AG-01 to AG-10. Each change
 *Figure 5:* The Agnostos sequencing sample journey. Each step is coloured by the team that owns it.
 ```
 
-:::{dropdown} What happens at each step
-1. **AG-01 Request and sample receipt.** The request is checked, the sample is assessed against the acceptance criteria and it is registered in LIMS.
-2. **AG-02 Nucleic acid extraction.** Nucleic acid is extracted from the sample and quantified.
-3. **AG-03 Library preparation.** Illumina sequencing libraries are prepared and indexed.
-4. **AG-04 Sequencing and run QC.** The libraries are sequenced and the run is checked against run-level QC.
-5. **AG-05 Sequence data receipt.** FASTQ files are transferred to the bioinformatics cluster and checked for completeness and integrity.
-6. **AG-06 Bioinformatics analysis.** The pipeline runs read QC, assembly, variant calling, resistance prediction, lineage assignment and results QC, then produces an analytical report.
-7. **AG-07 Interpretation.** A clinical scientist interprets the results and drafts the clinical report.
-8. **AG-08 Authorisation.** A second clinical scientist checks and authorises the report.
-9. **AG-09 Report release.** The authorised report is released to the requesting clinician.
-10. **AG-10 Storage and archival.** Sequence data and results are stored and archived under the retention policy.
+### What happens at each step
+
+:::{dropdown} {octicon}`checklist;1.2em;sd-mr-1` AG-01 · Request and sample receipt
+The request is checked, the sample is assessed against the acceptance criteria and it is registered in LIMS.
+:::
+
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` AG-02 · Nucleic acid extraction
+Nucleic acid is extracted from the sample and quantified.
+:::
+
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` AG-03 · Library preparation
+Illumina sequencing libraries are prepared and indexed.
+:::
+
+:::{dropdown} {octicon}`server;1.2em;sd-mr-1` AG-04 · Sequencing and run QC
+The libraries are sequenced and the run is checked against run-level QC.
+:::
+
+:::{dropdown} {octicon}`download;1.2em;sd-mr-1` AG-05 · Sequence data receipt
+FASTQ files are transferred to the bioinformatics cluster and checked for completeness and integrity.
+:::
+
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` AG-06 · Bioinformatics analysis
+The pipeline runs read QC, assembly, variant calling, resistance prediction, lineage assignment and results QC, then produces an analytical report.
+:::
+
+:::{dropdown} {octicon}`search;1.2em;sd-mr-1` AG-07 · Interpretation
+A clinical scientist interprets the results and drafts the clinical report.
+:::
+
+:::{dropdown} {octicon}`shield-check;1.2em;sd-mr-1` AG-08 · Authorisation
+A second clinical scientist checks and authorises the report.
+:::
+
+:::{dropdown} {octicon}`mail;1.2em;sd-mr-1` AG-09 · Report release
+The authorised report is released to the requesting clinician.
+:::
+
+:::{dropdown} {octicon}`database;1.2em;sd-mr-1` AG-10 · Storage and archival
+Sequence data and results are stored and archived under the retention policy.
 :::
 
 ---
