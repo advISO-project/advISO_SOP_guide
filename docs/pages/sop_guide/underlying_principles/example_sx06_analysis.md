@@ -6,14 +6,14 @@
 
 **Underlying Principles**
 
-Reads are quality-trimmed, then assembled into a consensus sequence against the pathogen reference genome. Differences from the reference are called as variants and compared with the resistance mutation catalogue to predict resistance. The consensus is assigned to a lineage using the current lineage scheme. Resistance can first emerge in a small part of the pathogen population, so the pipeline also reports resistance variants present in at least 5% of reads. Detecting variants at that level needs sequencing depth in the thousands at the resistance positions. Results QC then checks that coverage and depth are high enough for these results to be reliable. Figure 1 gives an overview of the pipeline and how its data are stored.
+Reads are quality-trimmed, then assembled into a consensus sequence against the pathogen reference genome. Differences from the reference are called as variants and compared with the resistance mutation catalogue to predict resistance. The consensus is assigned to a lineage using the current lineage scheme. Resistance can first emerge in a small part of the pathogen population, so the pipeline also reports resistance variants present in at least 5% of reads. Detecting variants at that level needs sequencing depth in the thousands at the resistance positions. Results QC then checks that coverage and depth are high enough for these results to be reliable. Figure 1 gives an overview of the pipeline.
 
 ```{figure} ../../../_static/images/agnostos_pipeline.svg
 :align: center
 :width: 100%
-:alt: The Agnostos sequencing pipeline: read QC, assembly, variant calling, variant annotation, lineage assignment, results QC and the analytical report. Passed samples go to interpretation; failed samples go to the wet laboratory repeat worklist. Raw reads, version records and reports move from hot to medium storage and then to a long-term archive; intermediate result files are deleted after 1 year.
+:alt: The Agnostos sequencing pipeline: read QC, assembly, variant calling, variant annotation, lineage assignment, results QC and the analytical report. Passed samples go to interpretation; failed samples go to the wet laboratory repeat worklist.
 
-*Figure 1:* Overview of the Agnostos sequencing bioinformatics pipeline and how its data are stored. Reference resources feed the assembly, variant calling, annotation and lineage steps. Samples that fail results QC are returned to the wet laboratory.
+*Figure 1:* Overview of the Agnostos sequencing bioinformatics pipeline. Reference resources feed the assembly, variant calling, annotation and lineage steps. Samples that fail results QC are returned to the wet laboratory.
 ```
 
 ::::
