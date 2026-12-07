@@ -77,7 +77,7 @@ Interpret the results in clinical context, and prepare and authorise the clinica
 
 ## The test at a glance
 
-A clinician requests Agnostos sequencing to help decide how to treat a patient. The laboratory sequences the pathogen's genome using the Illumina MiSeq i100 platform, and a bioinformatics pipeline turns the raw reads into a consensus sequence, assigns a lineage, and predicts resistance. These are interpreted, authorised and returned to the requesting clinician as a clinical report.
+A clinician requests Agnostos sequencing to help decide how to treat a patient. The laboratory sequences the pathogen's genome using the Illumina MiSeq i100 platform, and a bioinformatics pipeline turns the raw reads into a consensus sequence, assigns a lineage, and predicts resistance. These are interpreted, authorised and returned to the requesting clinician as a clinical report (Figure 4).
 
 ```{figure} ../../_static/images/agnostos_overview.*
 :alt: The Agnostos sequencing test in five stages - request from the clinician; sample receipt by sample reception; sequencing in the wet laboratory; analysis by bioinformatics; interpretation and reporting by the clinical scientists.
@@ -91,7 +91,7 @@ A clinician requests Agnostos sequencing to help decide how to treat a patient. 
 
 ## The sample journey
 
-The sample journey is made up of ten steps, numbered AG-01 to AG-10. Each change of column in the diagram is a handoff from one team to another.
+The sample journey is made up of ten steps, numbered AG-01 to AG-10 (Figure 5). Each change of column in the diagram is a handoff from one team to another.
 
 ```{figure} ../../_static/images/agnostos_sample_journey.*
 :alt: Swimlane diagram of the ten Agnostos sequencing steps across sample reception, the wet laboratory, bioinformatics and clinical scientists, grouped into pre-examination, examination and post-examination phases.

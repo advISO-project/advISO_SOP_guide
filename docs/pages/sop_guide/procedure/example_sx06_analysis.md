@@ -14,7 +14,7 @@ Every Agnostos sequencing run has an entry in the QC release database. The pipel
 :class: sx-sub
 ```
 
-The sequencer writes its data to the staging server. When the run finishes, it writes a run-completion file, which triggers a scheduled job that transfers the data to the production server (AG-BIO-SOP-001). When the transfer has finished, a second scheduled job starts the pipeline. The pipeline emails the bioinformatics team when it completes or fails. For each run on the LIMS Agnostos sequencing bioinformatics worklist, open the QC release database, find the run by its Run ID and check its status:
+The sequencer writes its data to the staging server. When the run finishes, it writes a run-completion file, which triggers a scheduled job that transfers the data to the production server (AG-BIO-SOP-001). When the transfer has finished, a second scheduled job starts the pipeline. The pipeline emails the bioinformatics team when it completes or fails. For each run on the LIMS Agnostos sequencing bioinformatics worklist, open the QC release database, find the run by its Run ID and check its status (Figure 2):
 
 | Status in the database | What to do |
 | --- | --- |
@@ -75,7 +75,7 @@ If any of these checks fails, do not review the samples. Go to step 6.
 :class: sx-sub
 ```
 
-The database flags each sample PASS or FAIL against the thresholds in Appendix 1. Review every sample before authorising the run:
+The database flags each sample PASS or FAIL against the thresholds in Appendix 1. Review every sample before authorising the run (Figure 3):
 
 1. **Passed samples.** Open the analytical report and check that the laboratory number and Run ID in its header match the database entry.
 2. **Failed samples.** Open the sample's QC report and read classification to confirm the reason for the failure. Record the reason in the database's comment field, for example "Mean depth = 412× (threshold ≥1,000×); high proportion of human reads". The run cannot be authorised until every failed sample has a reason recorded.

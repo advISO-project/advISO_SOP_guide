@@ -49,7 +49,7 @@ Work through each criterion in Appendix 1. In LIMS, the reception checklist for 
 :class: sx-sub
 ```
 
-1. In **Reception**, select **New registration**.
+1. In **Reception**, select **New registration** (Figure 1).
 2. Search for the patient by NHS number. If a record is found, check that the name and date of birth match the form. If no record is found, search by name and date of birth; if still none, select **New patient** and enter the details exactly as on the form.
 3. Add test code `AGSEQ`, then enter the sample type, date and time of collection, and requester code. LIMS records the time of receipt automatically.
 4. Select **Save**. LIMS creates the laboratory number and prints three labels.
@@ -79,7 +79,7 @@ Work through each criterion in Appendix 1. In LIMS, the reception checklist for 
 2. Place it in the quarantine rack in the refrigerator, not the Agnostos sequencing rack.
 3. Bring the sample and its request form to the attention of the laboratory section lead within 1 hour.
 4. Where the request form has insufficient information, for example no date of collection or an unclear sample type, the laboratory section lead contacts the requesting clinician to obtain it, and records in LIMS who provided the information and when.
-5. The laboratory section lead then decides one of:
+5. The laboratory section lead then decides one of the following (Figure 2):
    - **Accept**: the sample is released to the Agnostos sequencing rack, and LIMS adds the comment chosen by the laboratory section lead to the report.
    - **Reject**: LIMS records the rejection code from Appendix 2.
 6. For rejected samples, telephone the requester the same working day. Record in LIMS who you spoke to, when, and that a repeat sample was requested.

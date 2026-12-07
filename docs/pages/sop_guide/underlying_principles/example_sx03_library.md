@@ -6,7 +6,7 @@
 
 **Underlying Principles**
 
-The Illumina DNA Prep kit uses bead-linked transposome chemistry. Transposomes bound to beads fragment the DNA and add Illumina adapters in one step, called tagmentation. Once the beads are saturated with DNA no further tagmentation occurs, which normalises the amount of library produced per sample. A limited-cycle PCR then amplifies the fragments and adds unique dual indexes, so that samples can be pooled and sequenced together.
+The Illumina DNA Prep kit uses bead-linked transposome chemistry. Transposomes bound to beads fragment the DNA and add Illumina adapters in one step, called tagmentation. Once the beads are saturated with DNA no further tagmentation occurs, which normalises the amount of library produced per sample. A limited-cycle PCR then amplifies the fragments and adds unique dual indexes, so that samples can be pooled and sequenced together (Figure 1).
 
 ```{figure} ../../../_static/images/bead_linked_chemistry.svg
 :align: center

@@ -30,7 +30,7 @@ As genomics becomes an ever more integral part of disease diagnostics and pathog
 *Figure 1:* What laboratory and bioinformatics SOPs typically need to describe.
 ```
 
-Unlike laboratory SOPs, which focus on physical procedures and equipment, bioinformatics SOPs must describe digital workflows, computational tools, data management processes, and software dependencies. Consequently existing SOP structures and formats designed for wet-lab procedures may not be fully appropriate for documenting bioinformatics workflows.
+Unlike laboratory SOPs, which focus on physical procedures and equipment, bioinformatics SOPs must describe digital workflows, computational tools, data management processes, and software dependencies (Figure 1). Consequently existing SOP structures and formats designed for wet-lab procedures may not be fully appropriate for documenting bioinformatics workflows.
 
 ---
 

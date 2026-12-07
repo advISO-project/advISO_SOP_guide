@@ -6,6 +6,8 @@
 
 **Procedure**
 
+Figure 1 summarises the procedure.
+
 ```{figure} ../../../_static/images/ag_training_process.svg
 :align: center
 :width: 100%
@@ -28,7 +30,7 @@
 :class: sx-sub
 ```
 
-1. For each sub-area submitted, read the evidence against the framework's level descriptions, and decide which level it supports. Judge the evidence, not the self-assessment.
+1. For each sub-area submitted, read the evidence against the framework's level descriptions, and decide which level it supports (Figure 2). Judge the evidence, not the self-assessment.
 2. Select that level as the reviewer's level. If it differs from the self-assessed level, higher or lower, explain why in the comment box.
 3. If the evidence is sufficient, select **Sign off**. The database records the reviewer's level, your name and the date, and sets the expiry date from the validity period: 2 years, or 1 year for sub-areas marked as fast-changing.
 4. If the evidence is not sufficient for any level the member of staff needs, select **Return with feedback** and explain what is missing. The member of staff strengthens the evidence and resubmits.
@@ -79,7 +81,7 @@ Some tasks are simple and repeated daily or weekly, such as checking the pipelin
 :class: sx-sub
 ```
 
-1. The database flags any sub-area within 2 months of its expiry date, and emails the member of staff and the Lead Bioinformatician.
+1. The database flags any sub-area within 2 months of its expiry date, and emails the member of staff and the Lead Bioinformatician (Figure 3).
 2. Before a level expires, add new evidence and resubmit the sub-area for review (steps 1 and 2).
 3. If a level expires, the database moves the member of staff to *Full SOP (supervised)* for every SOP that depends on it until it is signed off again.
 4. Anyone who has not performed an SOP for 12 months works at *Full SOP (supervised)* until one supervised run, or for a DOP task one observation, has been completed.

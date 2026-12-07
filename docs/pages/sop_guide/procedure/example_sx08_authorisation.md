@@ -12,7 +12,7 @@ Work through the authorisation worklist in date order, oldest first, unless a re
 :class: sx-sub
 ```
 
-1. In LIMS, open **Authorisation** and select the Agnostos sequencing worklist.
+1. In LIMS, open **Authorisation** and select the Agnostos sequencing worklist (Figure 1).
 2. Open the next report. Check the **Interpreted by** field. If it shows your name, return the report to the worklist and take the next one; you must not authorise your own interpretation.
 
 ```{figure} ../../../_static/images/ag08_lims_authorisation_worklist.png
@@ -27,7 +27,7 @@ Work through the authorisation worklist in date order, oldest first, unless a re
 :class: sx-sub
 ```
 
-Open the scanned request form from the report's **Documents** tab and confirm each of the following matches the draft report:
+Open the scanned request form from the report's **Documents** tab and confirm each of the following matches the draft report (Figure 2):
 
 - full name, date of birth and NHS number;
 - laboratory number;
@@ -90,7 +90,7 @@ Select **Return to interpreter**, choose the reason (Identity mismatch, Analytic
 1. Telephone the requester within 1 hour of authorisation, using the number on the request form or the hospital switchboard.
 2. Confirm you are speaking to the requesting clinician or a registered member of their team, and confirm the patient's name and date of birth with them.
 3. Give the result as written in the authorised report and ask them to read it back.
-4. In LIMS, add a **Telephoned result** entry with the name and role of the person told, the date and time, and your name.
+4. In LIMS, add a **Telephoned result** entry with the name and role of the person told, the date and time, and your name (Figure 3).
 5. If you cannot reach anyone within 1 hour, tell the Lead Clinical Scientist and record each attempt in LIMS.
 
 ```{figure} ../../../_static/images/ag08_lims_telephoned_result.png

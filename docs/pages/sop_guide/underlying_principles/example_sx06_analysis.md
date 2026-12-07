@@ -6,7 +6,7 @@
 
 **Underlying Principles**
 
-Reads are quality-trimmed, then assembled into a consensus sequence against the pathogen reference genome. Differences from the reference are called as variants and compared with the resistance mutation catalogue to predict resistance. The consensus is assigned to a lineage using the current lineage scheme. Resistance can first emerge in a small part of the pathogen population, so the pipeline also reports resistance variants present in at least 5% of reads. Detecting variants at that level needs sequencing depth in the thousands at the resistance positions. Results QC then checks that coverage and depth are high enough for these results to be reliable.
+Reads are quality-trimmed, then assembled into a consensus sequence against the pathogen reference genome. Differences from the reference are called as variants and compared with the resistance mutation catalogue to predict resistance. The consensus is assigned to a lineage using the current lineage scheme. Resistance can first emerge in a small part of the pathogen population, so the pipeline also reports resistance variants present in at least 5% of reads. Detecting variants at that level needs sequencing depth in the thousands at the resistance positions. Results QC then checks that coverage and depth are high enough for these results to be reliable. Figure 1 gives an overview of the pipeline and how its data are stored.
 
 ```{figure} ../../../_static/images/agnostos_pipeline.svg
 :align: center
