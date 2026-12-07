@@ -18,14 +18,14 @@ Key points to cover include:
 
 ---
 
-:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` SX-01 · Sample receipt
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` AG-01 · Sample receipt
 
 ```{include} example_sx01_receipt.md
 ```
 
 :::
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` SX-03 · Library preparation
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` AG-03 · Library preparation
 
 ```{include} example_sx03_library.md
 ```

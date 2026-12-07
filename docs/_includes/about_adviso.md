@@ -1,6 +1,6 @@
 ## Other guides in this series
 
-This guide is part of the advISO Guide Series. Each guide covers a different part of accrediting bioinformatics services, all built around the same Service X case study.
+This guide is part of the advISO Guide Series. Each guide covers a different part of accrediting bioinformatics services, all built around the same Pathogen Agnostos case study.
 
 ```{raw} html
 <div class="asp">
@@ -83,8 +83,22 @@ a.aa-tile:hover { border-color:#2980B9; }
 </style>
 ```
 
-[Find out more about the advISO project &rarr;](https://www.cardiff.ac.uk/adviso-bioinformatics-accreditation)
-
 ```{raw} html
-<p class="lp-fund" style="font-size:88%;color:#555D6A;margin-top:4px;">Funded by Wellcome through the project <em>ISO in a Box: Developing a framework to enable the development of end-to-end genomics-based ISO 15189 and ISO 17025 accredited services, anywhere in the world</em> (Grant Reference: 228162/Z/23/Z).</p>
+<div class="aa-fund">
+  <div class="aa-fund-t">
+    <b>Funded by Wellcome</b> <span class="aa-ref">228162/Z/23/Z</span>
+    <span class="aa-proj">ISO in a Box: Developing a framework to enable the development of end-to-end genomics-based ISO 15189 and ISO 17025 accredited services, anywhere in the world</span>
+  </div>
+  <a class="aa-more" href="https://www.cardiff.ac.uk/adviso-bioinformatics-accreditation" target="_blank" rel="noopener">About advISO &rarr;</a>
+</div>
+<style>
+.aa-fund { display:flex; gap:16px; align-items:center; background:#F3F5F7; border:1px solid #E1E4E8; border-radius:10px; padding:14px 18px; margin:0 0 24px; }
+.aa-fund-t { flex:1; font-size:14px; line-height:1.5; color:#404040; }
+.aa-fund-t b { color:#14171C; }
+.aa-ref { display:inline-block; font:600 11.5px SFMono-Regular, Menlo, Consolas, monospace; background:#fff; border:1px solid #D5DAE1; border-radius:4px; padding:1px 6px; margin-left:6px; color:#404040; }
+.aa-proj { display:block; color:#555D6A; font-style:italic; font-size:13.5px; margin-top:2px; }
+.rst-content a.aa-more, a.aa-more { white-space:nowrap; border:1px solid #2980B9; border-radius:6px; padding:7px 12px; font-weight:600; font-size:14px; text-decoration:none !important; }
+a.aa-more:hover { background:#2980B9; color:#fff !important; }
+@media (max-width:560px) { .aa-fund { flex-direction:column; align-items:flex-start; } }
+</style>
 ```

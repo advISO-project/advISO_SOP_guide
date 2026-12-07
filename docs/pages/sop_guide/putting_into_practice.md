@@ -5,7 +5,7 @@
 :class: tip
 
 - Every SOP is built from the same set of building blocks, using only those the procedure needs.
-- The Service X examples show how each block is written for different types of procedure.
+- The Pathogen Agnostos examples show how each block is written for different types of procedure.
 - An SOP is drafted, reviewed and authorised before it is put into use, and kept up to date through change requests and periodic review.
 ```
 
@@ -21,7 +21,7 @@ Work through these steps in order. Each step links to the part of the guide that
 <ol class="pp-path">
  <li><a href="purpose/purpose.html"><span class="pp-num">1</span><div><strong>Define the procedure</strong><span class="pp-d">Decide what the SOP is for and where its boundaries lie, as you will write them in its Purpose and Scope.</span></div></a></li>
  <li><a href="modular_alternative.html"><span class="pp-num">2</span><div><strong>Choose the building blocks</strong><span class="pp-d">Start with the required blocks, pick one from each pair that applies, and add any optional blocks the procedure needs.</span></div></a></li>
- <li><a href="building_blocks.html"><span class="pp-num">3</span><div><strong>Draft each section</strong><span class="pp-d">Follow the guidance for each block, using the Service X examples for a procedure like yours.</span></div></a></li>
+ <li><a href="building_blocks.html"><span class="pp-num">3</span><div><strong>Draft each section</strong><span class="pp-d">Follow the guidance for each block, using the Pathogen Agnostos examples for a procedure like yours.</span></div></a></li>
  <li><a href="sop_lifecycle.html#developing-an-sop"><span class="pp-num">4</span><div><strong>Review and authorise</strong><span class="pp-d">Have the draft reviewed by someone other than the author, then authorised before it is put into use.</span></div></a></li>
  <li><a href="sop_lifecycle.html#indexing-sops"><span class="pp-num">5</span><div><strong>Index and register it</strong><span class="pp-d">Give the SOP a unique document index and add it to the document register.</span></div></a></li>
  <li><a href="training_requirements/training_requirements.html"><span class="pp-num">6</span><div><strong>Train staff</strong><span class="pp-d">Make sure everyone who will perform the procedure is trained and signed off before they use it.</span></div></a></li>
@@ -54,6 +54,18 @@ A blank SOP with every building block as a heading, each marked required, pick o
 {octicon}`download;1em;sd-mr-1` Download the template (Word)
 ```
 :::
+
+---
+
+## Versions of this guide
+
+The guide is updated as practice and the standards change. Each release has a version number in the form MAJOR.MINOR.PATCH, shown at the foot of every page:
+
+- a **MAJOR** release (such as 2.0.0) changes the guidance itself, for example a building block is added, removed or redefined;
+- a **MINOR** release (such as 1.1.0) adds content, such as a new example, without changing existing guidance;
+- a **PATCH** release (such as 1.0.1) only corrects errors.
+
+When you use the guide to write or review SOPs, record the version you followed, for example in your SOP writing procedure or quality manual. After a MAJOR release, check the {ref}`release notes <release-notes>` to see whether any of your SOPs need revisiting. MINOR and PATCH releases need no action.
 
 ---
 

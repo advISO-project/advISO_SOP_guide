@@ -24,14 +24,14 @@ This section may include:
 
 ---
 
-:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` SX-06 · Bioinformatics analysis
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` AG-06 · Bioinformatics analysis
 
 ```{include} example_sx06_analysis.md
 ```
 
 :::
 
-:::{dropdown} {octicon}`person;1.2em;sd-mr-1` SX-08 · Report authorisation
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` AG-08 · Report authorisation
 
 ```{include} example_sx08_authorisation.md
 ```

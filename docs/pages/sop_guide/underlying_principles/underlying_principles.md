@@ -17,14 +17,14 @@ This section may include:
 
 ---
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` SX-03 · Library preparation
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` AG-03 · Library preparation
 
 ```{include} example_sx03_library.md
 ```
 
 :::
 
-:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` SX-06 · Bioinformatics analysis
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` AG-06 · Bioinformatics analysis
 
 ```{include} example_sx06_analysis.md
 ```

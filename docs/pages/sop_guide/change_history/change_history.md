@@ -24,27 +24,46 @@ Consider implementing a **threshold rule** for classifying changes. For example,
 
 ---
 
-:::{dropdown} Example
-  .. list-table::
-:header-rows: 1
-:widths: 15 60 20 15
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` AG-01 · Sample receipt
 
-* - Date
-  - Description of change
-  - Version implemented
-  - Authorised by
-* - 08/09/2022
-  - Major restructure to procedure section to make code review process clearer.
-  - V2.0
-  - J. Patel
-* - 15/01/2023
-  - GitLab templates added to appendix
-  - V1.1
-  - S. Thompson
-* - 14/01/2023
-  - Original document
-  - V1.0
-  - S. Thompson
+```{include} example_sx01_receipt.md
+```
+
+:::
+
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` AG-03 · Library preparation
+
+```{include} example_sx03_library.md
+```
+
+:::
+
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` AG-06 · Bioinformatics analysis
+
+```{include} example_sx06_analysis.md
+```
+
+:::
+
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` AG-08 · Report authorisation
+
+```{include} example_sx08_authorisation.md
+```
+
+:::
+
+:::{dropdown} {octicon}`git-pull-request;1.2em;sd-mr-1` Accessory · Pipeline code review
+
+```{include} example_sx_code_review.md
+```
+
+:::
+
+:::{dropdown} {octicon}`mortar-board;1.2em;sd-mr-1` Accessory · Staff training and competency
+
+```{include} example_sx_training.md
+```
+
 :::
 
 ```{raw} html
