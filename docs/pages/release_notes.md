@@ -28,7 +28,8 @@ The first official release of the guide. It sets out a modular approach to writi
 - {ref}`Case study: Pathogen Agnostos <case-study-service-x>`: a fictional laboratory, test and sample journey used for the examples throughout the guide.
 - {ref}`SOP building blocks <sop-building-blocks>`: writing guidance for all 21 blocks, each marked required, pick one or optional.
 - Six example SOPs from the case study laboratory, shown block by block and available in full as PDF downloads: request and sample receipt, Illumina library preparation, bioinformatics analysis, results QC and release, and report authorisation, plus two laboratory-wide SOPs for pipeline code review and staff training and competency. The examples include figures and illustrative screens from the laboratory's systems.
-- {ref}`Developing and maintaining SOPs <sop-lifecycle>`: drafting, review and authorisation, document indexing, change requests and periodic review.
+- {ref}`Developing and maintaining SOPs <sop-lifecycle>`: drafting, review and authorisation, document indexing, versioning, change requests and periodic review.
+- {ref}`Other controlled documents <other-documents>`: the other types of controlled document a laboratory needs, such as policies, work instructions, forms, lists and external documents, and when to use each.
 - {ref}`Putting it into practice <putting-into-practice>`: a checklist for writing a new SOP, and a blank advISO SOP template to download in Word format.
 - Links to the other advISO guides and the shared glossary, and an introduction to the advISO project and its partners.
 
