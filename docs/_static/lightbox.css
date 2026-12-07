@@ -23,27 +23,58 @@
 }
 
 #img-lightbox figure {
-  display: flex;
+  display: inline-flex;
   flex-direction: column;
-  align-items: center;
   margin: 0;
-  max-width: 90vw;
-  max-height: 90vh;
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+  cursor: default;
 }
 
 #img-lightbox img {
-  max-width: 90vw;
-  max-height: 80vh;
+  display: block;
+  max-width: calc(90vw - 32px);
+  max-height: calc(85vh - 90px);
   object-fit: contain;
-  border-radius: 4px;
-  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.4);
+  padding: 16px;
+  margin: 0 auto;
+  box-sizing: content-box;
+  cursor: zoom-out;
 }
 
 #img-lightbox figcaption {
-  color: #ddd;
-  font-size: 0.9em;
-  text-align: center;
-  margin-top: 12px;
-  padding: 0 24px;
-  max-width: 800px;
+  width: 0;
+  min-width: 100%;
+  box-sizing: border-box;
+  background: #F3F5F7;
+  border-top: 1px solid #E1E4E8;
+  padding: 10px 16px;
+  color: #555D6A;
+  font-size: 15px;
+  line-height: 1.5;
+  text-align: left;
+  font-style: normal;
+}
+
+#img-lightbox figcaption:empty {
+  display: none;
+}
+
+#img-lightbox figcaption p,
+#img-lightbox figcaption .caption-text {
+  margin: 0;
+  font-style: normal;
+}
+
+#img-lightbox figcaption .caption-text > em:first-child {
+  font-style: normal;
+  font-weight: 700;
+  color: #14171C;
+  margin-right: 4px;
+}
+
+#img-lightbox figcaption .headerlink {
+  display: none;
 }

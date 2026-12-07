@@ -11,7 +11,7 @@ from datetime import date
 guide_name = 'advISO SOP Writing Guide'
 author = 'Cardiff University, Public Health Wales, Wellcome Sanger Institute & University of the Western Cape'
 copyright = f'{date.today().year}, {author}'
-release = '1.0'
+release = '1.0.0'
 version = '1.0.0'
 
 under_development = False
@@ -215,6 +215,13 @@ details.sd-dropdown .wy-table-responsive table th {{
 .rst-content .sx-src a.sx-dl-cs:hover {{ background: #C25A16; border-color: #C25A16; color: #fff; }}
 .rst-content .sx-src a.sx-dl-acc {{ color: #5B6472; background: #EEF0F3; border-color: #CDD2D9; }}
 .rst-content .sx-src a.sx-dl-acc:hover {{ background: #5B6472; border-color: #5B6472; color: #fff; }}
+/* Figures: image and caption in one card, caption in a grey strip with a bold label */
+.rst-content figure {{ border: 1px solid #E1E4E8; border-radius: 10px; overflow: hidden; background: #fff; margin: 1.2em auto 1.6em !important; }}
+.rst-content figure > a, .rst-content figure > img {{ display: block; padding: 14px 14px 10px; }}
+.rst-content figure img {{ display: block; margin: 0 auto !important; }}
+.rst-content figure figcaption {{ background: #F3F5F7; border-top: 1px solid #E1E4E8; padding: 9px 14px; margin: 0 !important; text-align: left; font-style: normal; font-size: 14px; line-height: 1.5; color: #555D6A; }}
+.rst-content figure figcaption p, .rst-content figure figcaption .caption-text {{ margin: 0 !important; font-size: inherit; line-height: inherit; font-style: normal; }}
+.rst-content figure figcaption .caption-text > em:first-child {{ font-style: normal; font-weight: 700; color: #14171C; margin-right: 4px; }}
 """)
 
 _settings_path = os.path.join(os.path.dirname(__file__), '_brand_assets', '_settings.html')
