@@ -9,7 +9,8 @@
    <li><a href="pages/sop_guide/case_studies.html"><span class="lp-num" style="background:#2E8A5B">3</span><div><strong>Case study: Pathogen Agnostos</strong><span class="lp-d">The worked example used throughout this guide.</span></div></a></li>
    <li><a href="pages/sop_guide/building_blocks.html"><span class="lp-num" style="background:#7A3E9D">4</span><div><strong>SOP building blocks</strong><span class="lp-d">Writing guidance for each section of an SOP, with examples from the Pathogen Agnostos case study.</span></div></a></li>
    <li><a href="pages/sop_guide/sop_lifecycle.html"><span class="lp-num" style="background:#C25A16">5</span><div><strong>Developing and maintaining SOPs</strong><span class="lp-d">Drafting, review and authorisation, indexing, and keeping SOPs up to date.</span></div></a></li>
- <li><a href="pages/sop_guide/putting_into_practice.html"><span class="lp-num" style="background:#0F7C78">6</span><div><strong>Putting it into practice</strong><span class="lp-d">A checklist for writing a new SOP, a template to start from, and where to go next.</span></div></a></li>
+   <li><a href="pages/sop_guide/other_documents.html"><span class="lp-num" style="background:#9C3D54">6</span><div><strong>Other controlled documents</strong><span class="lp-d">Policies, work instructions, forms, lists and external documents, and how they fit with SOPs.</span></div></a></li>
+   <li><a href="pages/sop_guide/putting_into_practice.html"><span class="lp-num" style="background:#0F7C78">7</span><div><strong>Putting it into practice</strong><span class="lp-d">A checklist for writing a new SOP, a template to start from, and where to go next.</span></div></a></li>
   </ol>
   <a class="lp-btn" href="pages/sop_guide/introduction.html">Start reading &rarr;</a>
 </div>
