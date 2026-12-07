@@ -15,11 +15,11 @@
   <a class="lp-btn" href="pages/sop_guide/introduction.html">Start reading &rarr;</a>
 </div>
 <style>
-.lp-hero { background:#EAF5EF; border-left:6px solid #3A9E6B; border-radius:10px; padding:22px 26px; margin:6px 0 22px; }
+.lp-hero { background:#EAF5EF; border-left:6px solid #2E8A5B; border-radius:10px; padding:22px 26px; margin:6px 0 22px; }
 .lp-lead { font-size:118%; line-height:1.5; margin:0 0 8px !important; color:#14171C; }
 .lp-sub { margin:0 0 16px !important; color:#555D6A; }
 .lp-head { font-weight:700; color:#2E8A5B; text-transform:uppercase; letter-spacing:.05em; font-size:85%; margin:6px 0 4px !important; }
-.lp-btn { display:inline-block; margin-top:10px; background:#3A9E6B; color:#fff !important; font-weight:600; padding:8px 16px; border-radius:6px; text-decoration:none !important; }
+.lp-btn { display:inline-block; margin-top:10px; background:#2E8A5B; color:#fff !important; font-weight:600; padding:8px 16px; border-radius:6px; text-decoration:none !important; }
 .lp-btn:hover { background:#2E8A5B; }
 .rst-content ol.lp-path, .lp-path { list-style:none !important; margin:0 !important; padding:0 !important; }
 .rst-content .lp-path li, .lp-path li { margin:0 !important; list-style:none !important; }

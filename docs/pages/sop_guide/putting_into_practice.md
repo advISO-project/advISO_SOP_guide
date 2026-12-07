@@ -32,7 +32,7 @@ Work through these steps in order. Each step links to the part of the guide that
 .rst-content .pp-path li, .pp-path li { list-style:none !important; margin:0 !important; }
 .rst-content .pp-path a, .pp-path a { display:flex; gap:14px; align-items:flex-start; padding:10px 12px; border-radius:10px; text-decoration:none !important; color:inherit !important; }
 .pp-path a:hover { background:#F3F5F7; }
-.pp-num { flex:0 0 32px; height:32px; border-radius:50%; background:#3A9E6B; color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
+.pp-num { flex:0 0 32px; height:32px; border-radius:50%; background:#2E8A5B; color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; }
 .pp-path strong { display:block; color:#14171C; }
 .pp-path .pp-d { color:#555D6A; }
 </style>
