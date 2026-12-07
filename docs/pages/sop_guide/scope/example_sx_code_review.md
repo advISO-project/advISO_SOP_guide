@@ -6,11 +6,11 @@
 
 **Scope**
 
-This SOP applies to all code in the laboratory's bioinformatics pipeline repositories, such as the Agnostos sequencing pipeline, including Nextflow modules, scripts and configuration. The following related processes are covered by other SOPs and are not covered here:
+This SOP applies to all code in the laboratory's bioinformatics pipeline repositories, such as the Exemplar sequencing pipeline, including Nextflow modules, scripts and configuration. The following related processes are covered by other SOPs and are not covered here:
 
 - testing, release and deployment to production (BIO-SOP-005);
 - validation and verification after change (BIO-SOP-006);
-- updates to reference resources that need no code change (AG-BIO-SOP-007);
+- updates to reference resources that need no code change (EX-BIO-SOP-007);
 - development and tracking of coding competencies.
 
 ::::

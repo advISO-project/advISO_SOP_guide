@@ -42,9 +42,9 @@ Review comments, and how each was resolved, should be recorded.
 
 **In use.** Once authorised, the new version is published in the document management system and the previous version is withdrawn at the same time, so that only one version is ever in use.
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Agnostos example
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Exemplar example
 
-When the Agnostos sequencing laboratory wrote its pipeline code review SOP (BIO-SOP-004):
+When the Exemplar sequencing laboratory wrote its pipeline code review SOP (BIO-SOP-004):
 
 - **Draft:** a bioinformatician who maintains the pipeline wrote the first draft, then followed it to review a real merge request.
 - **Review:** a second bioinformatician checked it against the team's Git workflow, and a newly trained bioinformatician checked they could follow it unaided.
@@ -60,12 +60,12 @@ Every controlled document needs a unique **document index**. The index is how th
 
 Throughout this guide we have used the following structure: a service prefix, an owning team, a document type and a sequential number (Figure 7).
 
-```{figure} ../../_static/images/ag_document_index.svg
+```{figure} ../../_static/images/ex_document_index.svg
 :align: center
-:alt: The Agnostos sequencing document index AG-BIO-SOP-002 is made of four parts. AG is the service, BIO the owning team, SOP the document type and 002 the next free number for that team and document type.
+:alt: The Exemplar sequencing document index EX-BIO-SOP-002 is made of four parts. EX is the service, BIO the owning team, SOP the document type and 002 the next free number for that team and document type.
 :width: 100%
 
-*Figure 7:* How the Agnostos sequencing document index AG-BIO-SOP-002 is built.
+*Figure 7:* How the Exemplar sequencing document index EX-BIO-SOP-002 is built.
 ```
 
 Documents that apply across the laboratory rather than to one service, such as pipeline code review (BIO-SOP-004) and staff training and competency (BIO-SOP-009), leave out the service prefix.
@@ -117,18 +117,18 @@ The laboratory should keep a **document register** listing every controlled docu
 
 Each SOP should also show its index, version, date of authorisation and next review date on every page, usually in the header or footer, so a printed or downloaded copy can be checked against the register.
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Agnostos example
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Exemplar example
 
-An extract from the Agnostos sequencing document register.
+An extract from the Exemplar sequencing document register.
 
 | Index | Title | Version | Owner | Next review |
 |---|---|---|---|---|
-| AG-PRE-SOP-001 | Agnostos sequencing request and sample receipt | 3.0 | Sample reception lead | 03/2027 |
-| AG-LAB-SOP-003 | Agnostos sequencing Illumina library preparation | 3.0 | Wet laboratory lead | 09/2027 |
-| AG-BIO-SOP-002 | Agnostos sequencing bioinformatics analysis, results QC and release | 4.0 | Lead bioinformatician | 06/2027 |
+| EX-PRE-SOP-001 | Exemplar sequencing request and sample receipt | 3.0 | Sample reception lead | 03/2027 |
+| EX-LAB-SOP-003 | Exemplar sequencing Illumina library preparation | 3.0 | Wet laboratory lead | 09/2027 |
+| EX-BIO-SOP-002 | Exemplar sequencing bioinformatics analysis, results QC and release | 4.0 | Lead bioinformatician | 06/2027 |
 | BIO-SOP-004 | Pipeline code review | 2.1 | Lead bioinformatician | 01/2027 |
 | BIO-SOP-009 | Bioinformatics staff training and competency | 3.0 | Lead bioinformatician | 12/2028 |
-| AG-CS-SOP-002 | Agnostos sequencing report authorisation | 4.0 | Lead clinical scientist | 12/2028 |
+| EX-CS-SOP-002 | Exemplar sequencing report authorisation | 4.0 | Lead clinical scientist | 12/2028 |
 :::
 
 ---
@@ -152,9 +152,9 @@ If in doubt about whether a change is minor or major, treat it as major. A {doc}
 For bioinformatics procedures, keep the SOP version separate from the version of the pipeline or software it describes. A pipeline release does not need an SOP release unless the procedure changes, and an SOP can be updated without a new pipeline release. Where the SOP names the pipeline version it applies to, for example in its Resources and Tools section, updating that version number is itself a change to the SOP.
 :::
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Agnostos example
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Exemplar example
 
-AG-BIO-SOP-002 *Agnostos sequencing bioinformatics analysis, results QC and release* is at version 4.0.
+EX-BIO-SOP-002 *Exemplar sequencing bioinformatics analysis, results QC and release* is at version 4.0.
 
 - Updating the resistance catalogue version listed in its Resources and Tools section is a **minor** change, so the next version is **4.1** (followed step by step in the example at the end of this page).
 - Adding a new check to results QC that staff must carry out before release changes the procedure. This is a **major** change, so the next version is **5.0**.
@@ -202,11 +202,11 @@ Overdue reviews are a common audit finding. Each SOP should have a named owner, 
 
 When an SOP is withdrawn, usually as the outcome of a periodic review, or replaced by a new version, it should be removed from use straight away and marked as obsolete. A copy should be kept for the period set by the laboratory's retention policy, so that past work can be traced back to the procedure that was in use at the time. Its index is not reused.
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Agnostos example
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Exemplar example
 
 A new version of the resistance catalogue is released.
 
-1. A bioinformatician raises a change request against AG-BIO-SOP-002, as the SOP's Resources and Tools section lists the catalogue version.
+1. A bioinformatician raises a change request against EX-BIO-SOP-002, as the SOP's Resources and Tools section lists the catalogue version.
 2. The lead bioinformatician assesses it. The catalogue update needs verifying before use, and the new version changes no steps in the procedure, so it is classed as a minor change.
 3. Once the verification is complete, the pipeline release using the new catalogue is code reviewed under BIO-SOP-004. At the same time, the SOP is updated from version 4.0 to 4.1.
 4. A second bioinformatician reviews the SOP, the lead bioinformatician authorises it, and the release and SOP are put into use together.

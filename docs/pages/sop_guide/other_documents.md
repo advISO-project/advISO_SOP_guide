@@ -41,7 +41,7 @@ Laboratories often picture their documents as a hierarchy. At the top, a few doc
 
 **Code: SOP.** Describes *how* a procedure is carried out from start to finish, who does it and how its quality is assured. The other pages of this guide cover SOPs.
 
-*Example: AG-BIO-SOP-002 Agnostos sequencing bioinformatics analysis, results QC and release.*
+*Example: EX-BIO-SOP-002 Exemplar sequencing bioinformatics analysis, results QC and release.*
 :::
 
 :::{grid-item-card} {octicon}`tools;1.4em;sd-mr-1` Work instructions
@@ -49,7 +49,7 @@ Laboratories often picture their documents as a hierarchy. At the top, a few doc
 
 **Code: WI.** Gives step-by-step detail for a single task within a procedure, such as operating an instrument, restoring data from backup or restarting a failed pipeline run. A work instruction keeps the SOP readable, and can be updated without changing it.
 
-*Example: AG-BIO-WI-001 Restarting a failed Agnostos sequencing pipeline run.*
+*Example: EX-BIO-WI-001 Restarting a failed Exemplar sequencing pipeline run.*
 :::
 
 :::{grid-item-card} {octicon}`checklist;1.4em;sd-mr-1` Forms, worksheets and logs
@@ -57,7 +57,7 @@ Laboratories often picture their documents as a hierarchy. At the top, a few doc
 
 **Code: FRM.** A blank, controlled template that staff fill in while carrying out a procedure. The blank form is a controlled document. Once filled in, it becomes a record.
 
-*Examples: AG-LAB-FRM-003 Illumina DNA Prep worksheet; AG-LAB-FRM-004 UDI indexing log.*
+*Examples: EX-LAB-FRM-003 Illumina DNA Prep worksheet; EX-LAB-FRM-004 UDI indexing log.*
 :::
 
 :::{grid-item-card} {octicon}`people;1.4em;sd-mr-1` Lists and registers
@@ -65,7 +65,7 @@ Laboratories often picture their documents as a hierarchy. At the top, a few doc
 
 **Code: LST.** Information that several SOPs rely on and that changes more often than the SOPs themselves, such as authorised signatories, approved software and reference databases, or equipment. Keeping it in a list means the SOPs don't need a new version each time it changes.
 
-*Example: AG-CS-LST-001 Agnostos sequencing authorised signatory list.*
+*Example: EX-CS-LST-001 Exemplar sequencing authorised signatory list.*
 :::
 
 :::{grid-item-card} {octicon}`verified;1.4em;sd-mr-1` Validation and verification
@@ -73,7 +73,7 @@ Laboratories often picture their documents as a hierarchy. At the top, a few doc
 
 **Code: VAL.** A validation or verification plan sets out how a method, pipeline or database will be shown to be fit for purpose, and is authorised *before* the work starts. The report presents the results and is authorised once the work is complete. A report is not revised like an SOP: a new pipeline release or database version gets its own verification report. See the [advISO Validation Guide](https://adviso-validation-guide.readthedocs.io/).
 
-*Example: AG-LAB-VAL-003 Validation of Illumina DNA Prep for Agnostos sequencing.*
+*Example: EX-LAB-VAL-003 Validation of Illumina DNA Prep for Exemplar sequencing.*
 :::
 
 :::{grid-item-card} {octicon}`search;1.4em;sd-mr-1` Audits
@@ -127,7 +127,7 @@ For bioinformatics, a list of approved software, pipeline releases and reference
 
 Every controlled document follows the same lifecycle as an SOP (see {ref}`Developing and maintaining SOPs <sop-lifecycle>`). It is:
 
-- **indexed** with a unique index, using its own document type code, such as AG-LAB-FRM-003 or AG-CS-LST-001;
+- **indexed** with a unique index, using its own document type code, such as EX-LAB-FRM-003 or EX-CS-LST-001;
 - **reviewed and authorised** before it is used, by someone authorised for that area of work;
 - **versioned**, with a change history, and shown with its index, version and date on every page;
 - **listed in the document register**, with its owner and next review date;
@@ -141,22 +141,22 @@ A few points are specific to particular types:
 - **Validation and verification reports** are authorised once, when the work is complete. When a method, pipeline or database changes, a new report is written rather than the old one being revised, so each report stays a true account of what was tested.
 - **Records** are controlled through the laboratory's record management procedure rather than document control. See {doc}`Record Management <record_management/record_management>`.
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Agnostos example
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Exemplar example
 
-Some of the documents that support Agnostos sequencing, by type.
+Some of the documents that support Exemplar sequencing, by type.
 
 | Type | Index | Title |
 |---|---|---|
 | Policy | QMS-POL-003 | Laboratory training policy |
 | Policy | QMS-POL-005 | Incident management policy |
-| SOP | AG-LAB-SOP-003 | Agnostos sequencing Illumina library preparation |
+| SOP | EX-LAB-SOP-003 | Exemplar sequencing Illumina library preparation |
 | SOP | BIO-SOP-004 | Pipeline code review |
-| Work instruction | AG-BIO-WI-001 | Restarting a failed Agnostos sequencing pipeline run |
-| Form | AG-PRE-FRM-001 | Agnostos sequencing request form |
-| Form | AG-LAB-FRM-003 | Illumina DNA Prep worksheet |
-| List | AG-CS-LST-001 | Agnostos sequencing authorised signatory list |
+| Work instruction | EX-BIO-WI-001 | Restarting a failed Exemplar sequencing pipeline run |
+| Form | EX-PRE-FRM-001 | Exemplar sequencing request form |
+| Form | EX-LAB-FRM-003 | Illumina DNA Prep worksheet |
+| List | EX-CS-LST-001 | Exemplar sequencing authorised signatory list |
 | List | BIO-LST-001 | Approved bioinformatics software and reference databases |
-| Validation | AG-LAB-VAL-003 | Validation of Illumina DNA Prep for Agnostos sequencing |
+| Validation | EX-LAB-VAL-003 | Validation of Illumina DNA Prep for Exemplar sequencing |
 | List | QMS-LST-002 | Internal audit programme |
 | External | EXT-012 | Illumina DNA Prep reference guide |
 

@@ -7,7 +7,7 @@ On the basis of the {doc}`modular SOP structure <modular_alternative>`, we have 
 - Guidance on what content to include.
 - Example content for different types of procedures.
 
-The examples are taken from {ref}`Pathogen Agnostos <case-study-service-x>`, a fictional case study which follows a single sample from receipt to an authorised report.
+The examples are taken from {ref}`Pathogen Exemplar <case-study-service-x>`, a fictional case study which follows a single sample from receipt to an authorised report.
 
 ```{toctree}
 :hidden:

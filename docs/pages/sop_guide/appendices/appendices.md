@@ -19,28 +19,28 @@ Anything users need in order to perform the procedure belongs in the main body; 
 
 ---
 
-:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` AG-01 · Sample receipt
+:::{dropdown} {octicon}`inbox;1.2em;sd-mr-1` EX-01 · Sample receipt
 
 ```{include} example_sx01_receipt.md
 ```
 
 :::
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` AG-03 · Library preparation
+:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` EX-03 · Library preparation
 
 ```{include} example_sx03_library.md
 ```
 
 :::
 
-:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` AG-06 · Bioinformatics analysis
+:::{dropdown} {octicon}`cpu;1.2em;sd-mr-1` EX-06 · Bioinformatics analysis
 
 ```{include} example_sx06_analysis.md
 ```
 
 :::
 
-:::{dropdown} {octicon}`person;1.2em;sd-mr-1` AG-08 · Report authorisation
+:::{dropdown} {octicon}`person;1.2em;sd-mr-1` EX-08 · Report authorisation
 
 ```{include} example_sx08_authorisation.md
 ```

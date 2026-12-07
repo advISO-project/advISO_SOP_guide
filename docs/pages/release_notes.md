@@ -25,7 +25,7 @@ The first official release of the guide. It sets out a modular approach to writi
 
 - {doc}`Introduction <sop_guide/introduction>`: why SOP templates designed for the wet laboratory don't fit bioinformatics, and the other procedures a modern laboratory needs to document.
 - {doc}`A modular alternative <sop_guide/modular_alternative>`: the building block approach, with figures showing how blocks combine into SOPs for different types of procedure.
-- {ref}`Case study: Pathogen Agnostos <case-study-service-x>`: a fictional laboratory, test and sample journey used for the examples throughout the guide.
+- {ref}`Case study: Pathogen Exemplar <case-study-service-x>`: a fictional laboratory, test and sample journey used for the examples throughout the guide.
 - {ref}`SOP building blocks <sop-building-blocks>`: writing guidance for all 21 blocks, each marked required, pick one or optional.
 - Six example SOPs from the case study laboratory, shown block by block and available in full as PDF downloads: request and sample receipt, Illumina library preparation, bioinformatics analysis, results QC and release, and report authorisation, plus two laboratory-wide SOPs for pipeline code review and staff training and competency. The examples include figures and illustrative screens from the laboratory's systems.
 - {ref}`Developing and maintaining SOPs <sop-lifecycle>`: drafting, review and authorisation, document indexing, versioning, change requests and periodic review.

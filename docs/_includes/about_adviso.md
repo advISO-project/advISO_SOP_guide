@@ -1,6 +1,6 @@
 ## Other guides in this series
 
-This guide is part of the advISO Guide Series. Each guide covers a different part of accrediting bioinformatics services, all built around the same Pathogen Agnostos case study.
+This guide is part of the advISO Guide Series. Each guide covers a different part of accrediting bioinformatics services, all built around the same Pathogen Exemplar case study.
 
 ```{raw} html
 <div class="asp">

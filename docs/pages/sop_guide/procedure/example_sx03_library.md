@@ -1,5 +1,5 @@
 ```{raw} html
-<p class="sx-src"><svg class="sx-src-icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M2 1.75C2 .784 2.784 0 3.75 0h6.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0 1 13.25 16h-9.5A1.75 1.75 0 0 1 2 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h9.5a.25.25 0 0 0 .25-.25V6h-2.75A1.75 1.75 0 0 1 9 4.25V1.5Zm6.75.062V4.25c0 .138.112.25.25.25h2.688l-.011-.013-2.914-2.914-.013-.011Z"/></svg> Extract from <code>AG-LAB-SOP-003</code> Agnostos sequencing Illumina library preparation <a class="sx-src-dl sx-dl-lab" href="../../../_static/downloads/AG-LAB-SOP-003.pdf" target="_blank" rel="noopener">Full SOP (PDF)</a></p>
+<p class="sx-src"><svg class="sx-src-icon" viewBox="0 0 16 16" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M2 1.75C2 .784 2.784 0 3.75 0h6.586c.464 0 .909.184 1.237.513l2.914 2.914c.329.328.513.773.513 1.237v9.586A1.75 1.75 0 0 1 13.25 16h-9.5A1.75 1.75 0 0 1 2 14.25Zm1.75-.25a.25.25 0 0 0-.25.25v12.5c0 .138.112.25.25.25h9.5a.25.25 0 0 0 .25-.25V6h-2.75A1.75 1.75 0 0 1 9 4.25V1.5Zm6.75.062V4.25c0 .138.112.25.25.25h2.688l-.011-.013-2.914-2.914-.013-.011Z"/></svg> Extract from <code>EX-LAB-SOP-003</code> Exemplar sequencing Illumina library preparation <a class="sx-src-dl sx-dl-lab" href="../../../_static/downloads/EX-LAB-SOP-003.pdf" target="_blank" rel="noopener">Full SOP (PDF)</a></p>
 ```
 
 ::::{container} sx-extract sx-lab
@@ -12,9 +12,9 @@ Volumes and programme settings follow the kit's reference guide at the time of w
 :class: sx-sub
 ```
 
-1. Create the Run ID in the format `<YYYY-MM-DD>-AG-N<number of wells used>`. For example, 30 samples plus 2 controls prepared on 8 March 2026 gives `2026-03-08-AG-N32`.
-2. Open the UDI indexing log (AG-LAB-FRM-004) and take the next unused index set (1 to 16). Write the Run ID against it. Never reuse an index set on consecutive runs.
-3. Start a new Illumina DNA Prep worksheet (AG-LAB-FRM-003) and write the Run ID, your initials, the date and the index set number at the top.
+1. Create the Run ID in the format `<YYYY-MM-DD>-EX-N<number of wells used>`. For example, 30 samples plus 2 controls prepared on 8 March 2026 gives `2026-03-08-EX-N32`.
+2. Open the UDI indexing log (EX-LAB-FRM-004) and take the next unused index set (1 to 16). Write the Run ID against it. Never reuse an index set on consecutive runs.
+3. Start a new Illumina DNA Prep worksheet (EX-LAB-FRM-003) and write the Run ID, your initials, the date and the index set number at the top.
 
 ```{rubric} 2. Plate map
 :class: sx-sub
@@ -93,6 +93,6 @@ Prepare the reagents as set out in Appendix 1. Record the lot number and expiry 
 :class: sx-sub
 ```
 
-Label the pool tube with the Run ID and store it at −20 °C if it is not sequenced the same day. Hand the pool and the completed worksheet to the sequencing operator. This is the handover to AG-04.
+Label the pool tube with the Run ID and store it at −20 °C if it is not sequenced the same day. Hand the pool and the completed worksheet to the sequencing operator. This is the handover to EX-04.
 
 ::::

@@ -12,7 +12,7 @@
 
 Figures 1 and 2 summarise the procedure. Steps inside a dotted box involve writing or reviewing code, and are done with reference to the coding standards and the checklists in the Appendix.
 
-```{figure} ../../../_static/images/ag_code_review_triage.svg
+```{figure} ../../../_static/images/ex_code_review_triage.svg
 :align: center
 :width: 100%
 :alt: Flowchart. The Reporter identifies a need for new or changed code and opens an issue using the Change request template, labelled bug, feature or maintenance. The Lead Bioinformatician triages it at the weekly team meeting. If it is not needed, the issue is closed with a comment explaining why. If it is needed, a priority of P1, P2 or P3 is set and a Developer and a different Reviewer are assigned, and the change is made and reviewed as in Figure 2.
@@ -20,7 +20,7 @@ Figures 1 and 2 summarise the procedure. Steps inside a dotted box involve writi
 *Figure 1:* How a need for new or changed code is raised and triaged.
 ```
 
-```{figure} ../../../_static/images/ag_code_review_change.svg
+```{figure} ../../../_static/images/ex_code_review_change.svg
 :align: center
 :width: 100%
 :alt: Flowchart. The Developer creates a branch from the issue, makes and commits the change, tests it locally and opens a merge request. The Reviewer reviews the change. If Required changes are found, the Reviewer records R and S comments, the Developer responds and asks the Reviewer to look again. If none remain, the Reviewer approves, and the Developer squash-merges, sets the version, tags it and closes the issue. The new version then goes to release under BIO-SOP-005, with verification under BIO-SOP-006 for MAJOR or MINOR changes.
@@ -28,14 +28,14 @@ Figures 1 and 2 summarise the procedure. Steps inside a dotted box involve writi
 *Figure 2:* How a code change is made, reviewed and approved.
 ```
 
-All work takes place in the pipeline's repository on the laboratory's version control platform, for example `agnostos-pipeline` for the Agnostos sequencing pipeline. The `main` branch always holds the latest reviewed code; nothing is committed to it directly.
+All work takes place in the pipeline's repository on the laboratory's version control platform, for example `exemplar-pipeline` for the Exemplar sequencing pipeline. The `main` branch always holds the latest reviewed code; nothing is committed to it directly.
 
 ```{rubric} 1. Raise an issue (Reporter)
 :class: sx-sub
 ```
 
 1. Open a new issue using the **Change request** issue template.
-2. Complete every field: a one-line title, what is needed, why it is needed, which pipeline steps are affected (for example, AG-06.4), and how the change will be shown to work.
+2. Complete every field: a one-line title, what is needed, why it is needed, which pipeline steps are affected (for example, EX-06.4), and how the change will be shown to work.
 3. Add the label `bug`, `feature` or `maintenance`.
 
 ```{rubric} 2. Triage (Lead Bioinformatician)

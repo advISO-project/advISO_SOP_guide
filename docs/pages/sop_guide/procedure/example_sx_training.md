@@ -8,7 +8,7 @@
 
 Figure 1 summarises the procedure.
 
-```{figure} ../../../_static/images/ag_training_process.svg
+```{figure} ../../../_static/images/ex_training_process.svg
 :align: center
 :width: 100%
 :alt: Flowchart. The member of staff self-assesses against the framework sub-areas and gathers portfolio evidence with evidence statements. A reviewer, a senior team member at least Proficient, reviews the portfolio and checks the level is right and the evidence enough. If not, feedback is given and the evidence strengthened and resubmitted. If so, the reviewer signs off the level with the evidence, date and validity period. The Lead Bioinformatician compares the profile with the SOP competency mapping, authorises at the highest level of responsibility met, and agrees a development plan for any gaps. Direct observation of routine tasks also supports authorisation. Each level is reassessed before it expires, after 1 or 2 years.
@@ -35,7 +35,7 @@ Figure 1 summarises the procedure.
 3. If the evidence is sufficient, select **Sign off**. The database records the reviewer's level, your name and the date, and sets the expiry date from the validity period: 2 years, or 1 year for sub-areas marked as fast-changing.
 4. If the evidence is not sufficient for any level the member of staff needs, select **Return with feedback** and explain what is missing. The member of staff strengthens the evidence and resubmits.
 
-```{figure} ../../../_static/images/ag_training_evidence_review.png
+```{figure} ../../../_static/images/ex_training_evidence_review.png
 :align: center
 :width: 100%
 :alt: Illustrative review screen in the competency database for sub-area 7.1 Pipeline orchestration. The member of staff has self-assessed at Proficient using a dropdown; their previous Proficient level has expired. The framework descriptions of Proficient and Expert are shown. Four evidence items are listed, each with a type, link and evidence statement: a new Nextflow pipeline written from scratch for transmission cluster detection, a lineage assignment subworkflow, a restructuring of the main pipeline to run per-sample steps in parallel, and a team workshop on writing Nextflow modules. In the review decision, the reviewer has selected Expert in their own level dropdown, marked as higher than self-assessed, ticked that the evidence is sufficient, explained the decision, and can sign off at Expert or return with feedback.
@@ -50,13 +50,13 @@ Figure 1 summarises the procedure.
 1. When a level is signed off, the database compares the profile with the mapping for each SOP the member of staff will perform, and shows the highest level of responsibility for which every minimum level is met.
 2. Check the comparison and select **Confirm authorisation**. The database records the level of responsibility and the date.
 3. Where a gap prevents the level of responsibility needed, add a development plan to the record: the sub-areas to develop, how (training course, mentoring, supervised work) and a target date.
-4. While authorised at *Full SOP (supervised)*, every run or task the member of staff completes is checked by a colleague authorised at *Full SOP (independent)* before results are released. The QC release database only accepts run authorisation from staff authorised at *Full SOP (independent)* for AG-BIO-SOP-002.
+4. While authorised at *Full SOP (supervised)*, every run or task the member of staff completes is checked by a colleague authorised at *Full SOP (independent)* before results are released. The QC release database only accepts run authorisation from staff authorised at *Full SOP (independent)* for EX-BIO-SOP-002.
 
 ```{rubric} 4. Direct observation for routine tasks
 :class: sx-sub
 ```
 
-Some tasks are simple and repeated daily or weekly, such as checking the pipeline status (AG-BIO-SOP-002, step 1). These are marked as DOP tasks in the mapping.
+Some tasks are simple and repeated daily or weekly, such as checking the pipeline status (EX-BIO-SOP-002, step 1). These are marked as DOP tasks in the mapping.
 
 1. An observer watches the member of staff perform the task on two occasions, on production or training data.
 2. The observer records each observation on the member of staff's record.
@@ -86,10 +86,10 @@ Some tasks are simple and repeated daily or weekly, such as checking the pipelin
 3. If a level expires, the database moves the member of staff to *Full SOP (supervised)* for every SOP that depends on it until it is signed off again.
 4. Anyone who has not performed an SOP for 12 months works at *Full SOP (supervised)* until one supervised run, or for a DOP task one observation, has been completed.
 
-```{figure} ../../../_static/images/ag_training_summary_sheet.png
+```{figure} ../../../_static/images/ex_training_summary_sheet.png
 :align: center
 :width: 100%
-:alt: Illustrative staff record in the competency database for one bioinformatician, viewed by the Lead Bioinformatician, with buttons to add an observation, edit the development plan and confirm authorisation. It shows a development plan and their current authorisations, including AG-BIO-SOP-002 at Full SOP (supervised) because sub-area 7.1 has expired, and their competency profile: for each sub-area the self-assessed level, signed-off level, number of evidence items, reviewer, sign-off date, expiry date and status. One sub-area is due for reassessment within 2 months and one has expired.
+:alt: Illustrative staff record in the competency database for one bioinformatician, viewed by the Lead Bioinformatician, with buttons to add an observation, edit the development plan and confirm authorisation. It shows a development plan and their current authorisations, including EX-BIO-SOP-002 at Full SOP (supervised) because sub-area 7.1 has expired, and their competency profile: for each sub-area the self-assessed level, signed-off level, number of evidence items, reviewer, sign-off date, expiry date and status. One sub-area is due for reassessment within 2 months and one has expired.
 
 *Figure 3:* A staff record in the competency database. Each sub-area shows the signed-off level and its expiry date, with warnings for levels nearing or past reassessment, and the authorisations that depend on them. Illustrative screen.
 ```

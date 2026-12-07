@@ -9,7 +9,7 @@
 | Document index | Document title |
 | --- | --- |
 | BIO-USR-001 | Competency database user guide |
-| AG-BIO-SOP-002 | Agnostos sequencing bioinformatics analysis, results QC and release (example of a mapped SOP) |
+| EX-BIO-SOP-002 | Exemplar sequencing bioinformatics analysis, results QC and release (example of a mapped SOP) |
 | BIO-SOP-004 | Pipeline code review |
 | BIO-SOP-006 | Pipeline change control and verification |
 | QMS-SOP-004 | Management of nonconforming work |

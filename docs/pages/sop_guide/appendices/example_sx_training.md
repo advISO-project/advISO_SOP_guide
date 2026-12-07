@@ -19,7 +19,7 @@ The four levels used in the advISO Bioinformatics Competency Guide, a simplified
 | Proficient | A high degree of skill. Performs tasks independently and handles complex and novel situations effectively. |
 | Expert | Deep understanding. Innovates and leads, guides others, makes strategic decisions and contributes to the discipline. |
 
-```{rubric} Appendix 2: Example SOP competency mapping, AG-BIO-SOP-002 Agnostos sequencing bioinformatics analysis, results QC and release (illustrative)
+```{rubric} Appendix 2: Example SOP competency mapping, EX-BIO-SOP-002 Exemplar sequencing bioinformatics analysis, results QC and release (illustrative)
 :class: sx-sub
 ```
 
@@ -34,7 +34,7 @@ The four levels used in the advISO Bioinformatics Competency Guide, a simplified
 | 7.2 Containers and reproducibility | – | Beginner | Competent | Proficient |
 | 8.1 Document control | Beginner | Beginner | Competent | Competent |
 
-*Monitoring only* covers step 1 of AG-BIO-SOP-002, checking the pipeline status, which is also a DOP task. *Troubleshooting* covers investigating failures beyond a simple relaunch, and runs placed on hold after a control failure (steps 2 and 6). Sub-areas 6.4 and 7.1 are marked as fast-changing, with a validity period of 1 year.
+*Monitoring only* covers step 1 of EX-BIO-SOP-002, checking the pipeline status, which is also a DOP task. *Troubleshooting* covers investigating failures beyond a simple relaunch, and runs placed on hold after a control failure (steps 2 and 6). Sub-areas 6.4 and 7.1 are marked as fast-changing, with a validity period of 1 year.
 
 ```{rubric} Appendix 3: Example evidence item (illustrative)
 :class: sx-sub
@@ -45,8 +45,8 @@ The four levels used in the advISO Bioinformatics Competency Guide, a simplified
 | Sub-area | 7.1 Pipeline orchestration |
 | Self-assessed level | Proficient |
 | Type of evidence | Code and workflows |
-| Link | Repository agnostos-relatedness, v1.0.0; validation report AG-BIO-VAL-002 |
-| Evidence statement | I wrote a new Nextflow pipeline from scratch to compare consensus genomes and flag possible transmission clusters. I designed its structure and parameters, built eight modules with pinned containers, wrote configuration profiles for the cluster and for testing, and set up nf-test and continuous integration. I wrote the documentation, and the pipeline passed validation (AG-BIO-VAL-002) before going into use. |
+| Link | Repository exemplar-relatedness, v1.0.0; validation report EX-BIO-VAL-002 |
+| Evidence statement | I wrote a new Nextflow pipeline from scratch to compare consensus genomes and flag possible transmission clusters. I designed its structure and parameters, built eight modules with pinned containers, wrote configuration profiles for the cluster and for testing, and set up nf-test and continuous integration. I wrote the documentation, and the pipeline passed validation (EX-BIO-VAL-002) before going into use. |
 | Reviewer's level | Expert |
 
 A good evidence statement says what the member of staff did themselves, links to where it can be checked, and shows the features of a level. The reviewer judges the evidence rather than the self-assessment. Here the member of staff claimed Proficient, but writing a whole pipeline from scratch, together with leading a redesign of the main pipeline and teaching the team to build modules elsewhere in the submission, matches "innovates and leads" and "guides others" in the Expert description, so the reviewer raised the level.
