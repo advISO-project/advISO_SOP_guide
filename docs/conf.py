@@ -16,7 +16,7 @@ version = '1.0.0'
 
 under_development = False
 
-guide_subtitle = 'SOP Guide'
+guide_subtitle = 'SOP Writing Guide'
 
 # Series sidebar colour, shared by every advISO guide (do not change per guide)
 sidebar_color = '#22324A'
