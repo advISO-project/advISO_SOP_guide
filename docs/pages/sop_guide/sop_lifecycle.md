@@ -42,7 +42,8 @@ Review comments, and how each was resolved, should be recorded.
 
 **In use.** Once authorised, the new version is published in the document management system and the previous version is withdrawn at the same time, so that only one version is ever in use.
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Exemplar example
+:::{admonition} In Exemplar sequencing
+:class: exemplar
 
 When the Exemplar sequencing laboratory wrote its pipeline code review SOP (BIO-SOP-004):
 
@@ -117,7 +118,8 @@ The laboratory should keep a **document register** listing every controlled docu
 
 Each SOP should also show its index, version, date of authorisation and next review date on every page, usually in the header or footer, so a printed or downloaded copy can be checked against the register.
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Exemplar example
+:::{admonition} In Exemplar sequencing
+:class: exemplar
 
 An extract from the Exemplar sequencing document register.
 
@@ -152,7 +154,8 @@ If in doubt about whether a change is minor or major, treat it as major. A {doc}
 For bioinformatics procedures, keep the SOP version separate from the version of the pipeline or software it describes. A pipeline release does not need an SOP release unless the procedure changes, and an SOP can be updated without a new pipeline release. Where the SOP names the pipeline version it applies to, for example in its Resources and Tools section, updating that version number is itself a change to the SOP.
 :::
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Exemplar example
+:::{admonition} In Exemplar sequencing
+:class: exemplar
 
 EX-BIO-SOP-002 *Exemplar sequencing bioinformatics analysis, results QC and release* is at version 4.0.
 
@@ -202,7 +205,8 @@ Overdue reviews are a common audit finding. Each SOP should have a named owner, 
 
 When an SOP is withdrawn, usually as the outcome of a periodic review, or replaced by a new version, it should be removed from use straight away and marked as obsolete. A copy should be kept for the period set by the laboratory's retention policy, so that past work can be traced back to the procedure that was in use at the time. Its index is not reused.
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Exemplar example
+:::{admonition} In Exemplar sequencing
+:class: exemplar
 
 A new version of the resistance catalogue is released.
 

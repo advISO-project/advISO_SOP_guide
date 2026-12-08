@@ -1,0 +1,13 @@
+/* "In Exemplar sequencing" boxes: the Pathogen Exemplar case study, same style across the advISO guides.
+   SOP Writing Guide palette: bright #65C27C, deep #26753E, tint #EDF9EF. */
+.rst-content .admonition.exemplar { background:#fff; border:1px solid #D3E8DA; border-radius:10px; padding:0 0 14px; box-shadow:none; margin:28px 0; overflow:hidden; }
+.rst-content .admonition.exemplar > .admonition-title { display:flex; align-items:center; gap:10px; background:#EDF9EF; color:#1E5A30; padding:9px 18px; margin:0 0 12px; border-bottom:1px solid #DCEEE1; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.07em; }
+.rst-content .admonition.exemplar > .admonition-title::before { content:"CASE STUDY"; display:inline-block; font-family:inherit; font-size:10.5px; letter-spacing:.08em; font-weight:700; color:#fff; background:#26753E; border-radius:10px; padding:2px 8px; margin:0; }
+.rst-content .admonition.exemplar > *:not(.admonition-title) { margin-left:18px !important; margin-right:18px !important; }
+.rst-content .admonition.exemplar p, .rst-content .admonition.exemplar li { font-size:95%; line-height:1.65; color:#30353D; }
+.rst-content .admonition.exemplar table.docutils { background:#fff; }
+.rst-content .admonition.exemplar > *:last-child, .rst-content .admonition.exemplar > .wy-table-responsive:last-child table { margin-bottom:0 !important; }
+.rst-content .admonition.exemplar .wy-table-responsive { overflow:visible; margin-bottom:16px; }
+.rst-content .admonition.exemplar table.docutils { width:100% !important; }
+.rst-content .admonition.exemplar table.docutils td, .rst-content .admonition.exemplar table.docutils th { white-space:normal !important; padding:6px 10px; }
+.rst-content .admonition.exemplar table.docutils td:first-child { white-space:nowrap !important; }

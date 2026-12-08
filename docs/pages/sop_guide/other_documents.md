@@ -141,7 +141,8 @@ A few points are specific to particular types:
 - **Validation and verification reports** are authorised once, when the work is complete. When a method, pipeline or database changes, a new report is written rather than the old one being revised, so each report stays a true account of what was tested.
 - **Records** are controlled through the laboratory's record management procedure rather than document control. See {doc}`Record Management <record_management/record_management>`.
 
-:::{dropdown} {octicon}`beaker;1.2em;sd-mr-1` Pathogen Exemplar example
+:::{admonition} In Exemplar sequencing
+:class: exemplar
 
 Some of the documents that support Exemplar sequencing, by type.
 

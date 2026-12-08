@@ -110,6 +110,7 @@ html_context = {
 html_css_files = [
     'custom.css',
     'lightbox.css',
+    'exemplar.css',
 ]
 
 html_js_files = [
