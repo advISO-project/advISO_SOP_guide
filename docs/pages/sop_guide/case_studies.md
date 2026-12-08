@@ -1,20 +1,23 @@
-# Case study
+# Worked example
 
-To show how each building block looks in practice, every example SOP in this guide is drawn from a single fictional case study, introduced below:
+To show how each building block looks in practice, every example SOP in this guide is drawn from a single fictional worked example, introduced below:
 
 (case-study-service-x)=
 ## Pathogen Exemplar
 ```{raw} html
 <style>#case-study-service-x + h2 { position:absolute !important; width:1px; height:1px; padding:0; margin:-1px; overflow:hidden; clip:rect(0,0,0,0); white-space:nowrap; border:0; }</style>
-<div class="px-intro">
-  <img src="../../_static/images/exemplar_logo.svg" alt="Pathogen Exemplar: an advISO case study" class="px-intro-logo">
-  <hr class="px-intro-divider">
-  <div class="px-intro-story">
+<div class="wx">
+  <div class="wx-h"><span class="wx-tag">Worked example</span><span>Used throughout this guide</span></div>
+  <div class="wx-top">
+    <img src="../../_static/images/exemplar_logo.svg" alt="Pathogen Exemplar: an advISO worked example" class="wx-logo">
+    <p class="wx-lead">A fictional pathogen, and the whole-genome sequencing service a regional laboratory sets up to track its drug-resistant strains.</p>
+  </div>
+  <div class="wx-story">
     <p>A few years ago, a pathogen known as Pathogen Exemplar began causing outbreaks of serious infection across the region. Treatment with Drug A brought the early outbreaks under control, but strains resistant to it soon began to spread, and some lineages were linked to clusters of cases that were hard to treat.</p>
     <p>Existing resistance testing took weeks, which was too slow to guide treatment or to track outbreaks as they unfolded. The regional laboratory was therefore asked to set up Exemplar sequencing, a new whole-genome sequencing service. It predicts resistance within days and assigns each sample to a lineage, so outbreaks can be followed in near real time.</p>
     <p>The laboratory is accredited to <a href="https://www.iso.org/standard/76677.html" target="_blank" rel="noopener">ISO 15189</a>, and the new service is to be brought within its scope of accreditation. That meant writing SOPs for every step, from the moment a sample arrives to the moment a report is released, many of them for procedures the laboratory had never documented before. This guide follows that work.</p>
   </div>
-  <dl class="px-facts">
+  <dl class="wx-facts">
     <div><dt>The test</dt><dd>Whole-genome sequencing for resistance prediction and lineage assignment</dd></div>
     <div><dt>Platform</dt><dd>Illumina MiSeq i100</dd></div>
     <div><dt>Laboratory</dt><dd>Clinical pathogen genomics, accredited to ISO 15189</dd></div>
@@ -22,23 +25,8 @@ To show how each building block looks in practice, every example SOP in this gui
     <div><dt>Sample journey</dt><dd>Ten steps, from request to report</dd></div>
     <div><dt>Examples</dt><dd>Six SOPs, used throughout this guide</dd></div>
   </dl>
-  <p class="px-intro-note">Pathogen Exemplar and the Exemplar sequencing service are not real, but the procedures documented are loosely based on real procedures used within ISO-accredited laboratories.</p>
+  <p class="wx-note"><span class="wx-fic">Fictional</span>Pathogen Exemplar and the Exemplar sequencing service are not real, but the procedures documented are loosely based on real procedures used within ISO-accredited laboratories.</p>
 </div>
-<style>
-.px-intro { background:#E7F0F7; border-radius:12px; padding:20px 24px; margin:8px 0 24px; }
-.px-intro-top { display:flex; align-items:center; gap:24px; }
-.px-intro-logo { display:block; width:360px; max-width:85%; height:auto; margin:0; }
-.px-intro-divider { border:none; border-top:4px solid #1D6492; margin:20px 0; }
-.px-intro-lead { margin:0 !important; font-size:110%; line-height:1.5; }
-.px-intro-story { margin-top:16px; padding-top:16px; }
-.px-intro-story p { margin:0 0 10px; line-height:1.6; }
-.px-facts { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:10px; margin:14px 0 12px; }
-.px-facts > div { background:#fff; border-radius:8px; padding:10px 12px; }
-.px-facts dt { font-weight:700; font-size:80%; color:#1D6492; text-transform:uppercase; letter-spacing:.04em; margin:0 0 2px !important; padding:0 !important; background:none !important; border:0 !important; }
-.px-facts dd { margin:0 !important; font-size:92%; line-height:1.4; }
-.px-intro-note { margin:0 !important; font-size:90%; color:#555D6A; font-style:italic; }
-@media (max-width:720px){ .px-facts { grid-template-columns:1fr 1fr; } .px-intro-top { flex-direction:column; align-items:flex-start; } }
-</style>
 ```
 
 Pathogen Exemplar is used across the advISO guide series, so the same laboratory, steps and documents appear in the [Audit Guide](https://adviso-audit-guide.readthedocs.io/), the [Competency Guide](https://adviso-competency-guide.readthedocs.io/) and the [Validation Guide](https://adviso-validation-guide.readthedocs.io/).

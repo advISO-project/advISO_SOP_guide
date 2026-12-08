@@ -5,7 +5,7 @@
 
 - SOPs make sure tasks are carried out consistently and correctly, and are essential in regulated settings such as clinical laboratories.
 - SOP templates were designed around wet-laboratory work, and do not fit bioinformatics pipelines or the many other procedures a modern laboratory needs to document.
-- This guide offers a modular alternative, illustrated throughout with a worked case study.
+- This guide offers a modular alternative, illustrated throughout with a worked example.
 ```
 
 ---
@@ -81,7 +81,7 @@ In the following pages we will introduce:
 How SOPs can be built from a standard set of building block sections, choosing only those each procedure needs.
 :::
 
-:::{grid-item-card} {octicon}`beaker;1.2em` Case study: Pathogen Exemplar
+:::{grid-item-card} {octicon}`beaker;1.2em` Worked example: Pathogen Exemplar
 :link: case-study-service-x
 :link-type: ref
 :class-card: card-accent accent-green

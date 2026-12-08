@@ -178,7 +178,7 @@ details.sd-dropdown .wy-table-responsive table th {{
   white-space: normal !important;
 }}
 
-/* Coloured accent cards (Introduction and case study pages) */
+/* Coloured accent cards (Introduction and worked example pages) */
 .card-accent {{ border-top-width: 5px !important; }}
 .accent-green {{ border-top-color: #2E8A5B !important; }}
 .accent-blue {{ border-top-color: #1D6492 !important; }}
@@ -206,7 +206,7 @@ details.sd-dropdown .wy-table-responsive table th {{
 .rst-content .admonition.block-optional {{ background: #F6EBF2; }}
 .rst-content .admonition.block-optional .admonition-title {{ background: #A8538A; }}
 
-/* Example SOP extracts: source line and team-coloured rule (team colours match the case study figures) */
+/* Example SOP extracts: source line and team-coloured rule (team colours match the worked example figures) */
 .sx-src {{ font-size: 85%; color: #555D6A; margin: 0 0 12px !important; display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }}
 .sx-src code {{ font-size: 95% !important; color: #14171C !important; background: #F1F3F5 !important; border: none !important; padding: 1px 6px !important; border-radius: 4px; }}
 .sx-src-icon {{ color: #7A818C; flex: none; }}
