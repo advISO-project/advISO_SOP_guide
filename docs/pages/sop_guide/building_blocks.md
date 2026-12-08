@@ -1,6 +1,14 @@
 (sop-building-blocks)=
 # SOP building blocks
 
+```{raw} html
+<div class="adv-stats">
+  <div><b>6</b><span>required blocks, included in every SOP</span></div>
+  <div><b>4</b><span>blocks in pairs: pick one from each pair</span></div>
+  <div><b>11</b><span>optional blocks, used where they apply</span></div>
+</div>
+```
+
 On the basis of the {doc}`modular SOP structure <modular_alternative>`, we have developed detailed writing guidance for each building block section. Each section includes:
 
 - A description of the section's purpose and importance.
