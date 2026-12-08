@@ -1,4 +1,4 @@
-/* "In Exemplar sequencing" boxes: the Pathogen Exemplar worked example, same style across the advISO guides.
+/* "Pathogen Exemplar" boxes: the Pathogen Exemplar worked example, same style across the advISO guides.
    SOP Writing Guide palette: bright #65C27C, deep #26753E, tint #EDF9EF. */
 .rst-content .admonition.exemplar { background:#fff; border:1px solid #D3E8DA; border-radius:10px; padding:0 0 14px; box-shadow:none; margin:28px 0; overflow:hidden; }
 .rst-content .admonition.exemplar > .admonition-title { display:flex; align-items:center; gap:10px; background:#EDF9EF; color:#1E5A30; padding:9px 18px; margin:0 0 12px; border-bottom:1px solid #DCEEE1; font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.07em; }
